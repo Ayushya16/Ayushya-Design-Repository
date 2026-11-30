@@ -1,5 +1,5 @@
 # Taste Profile: What I Like (Read This First)
-> The owner's personal design preferences, learned from real feedback rounds. These rules apply in **every mode** (Professional, Mix, Funky) and override generic defaults in the mode files when they conflict.
+> The owner's personal design preferences, learned from real feedback rounds. These rules apply to **everything**: decks in every mode (Professional, Mix, Funky), websites and explainer videos. They override generic defaults in the mode files when they conflict.
 > Each rule notes where it came from so an agent can judge how firm it is.
 
 ---
@@ -70,8 +70,8 @@
 | Situation | Mode | Why |
 |---|---|---|
 | Board / MBB-style analysis, case comp with a client problem | **Professional** | Action titles, MECE, sources. Still apply rules 3–9. |
-| One-slide application, personal story + data, consulting firm with its own brand | **Mix** | Professional rigour + personal story, illustration, icons, dotted boxes. Canonical: `case-studies/dalberg-one-slide.md`. |
-| Own startup pitch deck, especially one also shown on the website | **Mix · Style D** | Dark but not black, one jade accent, logo prominent. Canonical: `case-studies/optimaa-pitch-deck.md`. |
+| One-slide application, personal story + data, consulting firm with its own brand | **Mix** | Professional rigour + personal story, illustration, icons, dotted boxes. Canonical: `decks/case-studies/dalberg-one-slide.md`. |
+| Own startup pitch deck, especially one also shown on the website | **Mix · Style D** | Dark but not black, one jade accent, logo prominent. Canonical: `decks/case-studies/optimaa-pitch-deck.md`. |
 | Fest, creative pitch, youth audience | **Funky** | Saturated cards and energy. Still no em dashes, no fake data, aligned grid. |
 
 ---
@@ -86,6 +86,22 @@
 - **Things that can be clicked must look clickable**: constant gentle motion until touched.
 - **Mobile must work as well as desktop**, verified, not assumed.
 
-## 7. Websites
+## 7. Likes Added From the Later Optimaa Rounds
 
-The website half of this system lives in [`web/web-design.md`](web/web-design.md), with [`web/motion.md`](web/motion.md), [`web/mobile-and-qa.md`](web/mobile-and-qa.md) and [`web/ship-and-secure.md`](web/ship-and-secure.md). Sections 1–4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply there too.
+- **Fill empty space with something you can play with**, not decoration: the big particle logo that scatters under the cursor.
+- **Scroll should tell the story.** Smooth scrolling and a pinned scene that turns noise into the logo were asked for by name (Lenis, GSAP ScrollTrigger, Three.js).
+- **Mix component libraries, then make it one look.** React Bits + Kokonut UI pieces, rebuilt on my tokens. "A combination of everything", but it must look good in the end.
+- **The main call to action is the thing you can try** (the live simulator), not the thing you can read (the deck).
+- **Give credit where it's due.** Something that already exists (phone keyboards adapting to you) is a precedent, labelled "not our idea" on the site, the deck and the video alike.
+- **Videos are animated stories with a presenter, a human-sounding voice and music**, not slides with a fade. See [`decks/references/explainer-video.md`](decks/references/explainer-video.md).
+- **Hand back a table of every live link** to check after a round of changes.
+
+## 8. Where Each Medium Lives
+
+| Medium | Start here |
+|---|---|
+| Decks (Figma or code), one-slide applications | [`decks/SKILL.md`](decks/SKILL.md) |
+| Explainer and promo videos | [`decks/references/explainer-video.md`](decks/references/explainer-video.md) |
+| Websites and landing pages | [`website/SKILL.md`](website/SKILL.md) |
+
+Sections 1 to 4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply to all three.

@@ -1,6 +1,6 @@
 # Websites: What I Like
 > The website half of my design system. Learned from building and redesigning the Optimaa site (`optimaa.vercel.app`) and the flash separator simulator, with Vercel's Web Interface Guidelines, [taste-skill](https://github.com/Leonxlnx/taste-skill) and [unslop](https://github.com/heydamir/unslop) as the base.
-> Read [`../taste-profile.md`](../taste-profile.md) and [`../copy-and-data-integrity.md`](../copy-and-data-integrity.md) first. Everything there (no fake numbers, no em dashes, human copy) applies to websites too.
+> Read [`../../taste-profile.md`](../../taste-profile.md) and [`../../copy-and-data-integrity.md`](../../copy-and-data-integrity.md) first. Everything there (no fake numbers, no em dashes, human copy) applies to websites too.
 
 ---
 
@@ -13,7 +13,7 @@
 5. **Sentence case everywhere.** No uppercase tracked eyebrow labels, no italic serif emphasis words. For emphasis inside a heading, drop the second half to 50% opacity: `Learns your routine. <span class="opacity-50">Sets up the next step.</span>`
 6. **Interactive things must look interactive.** If a chart is clickable, it auto-cycles through its states with a pulsing halo on the active point, plus a small Pause/Play control. The cycle stops for good the moment the visitor picks a state. See [`motion.md`](motion.md).
 7. **Brand moment on load.** A short intro (under 2.8s) with the animated logo, then the page enters. The logo is prominent in the hero, not only in the navbar.
-8. **Motion is calm and purposeful.** One easing curve (`cubic-bezier(0.16, 1, 0.3, 1)`), reveals that play once, everything off under `prefers-reduced-motion`.
+8. **Motion is calm and purposeful.** One easing curve (`cubic-bezier(0.16, 1, 0.3, 1)`), reveals that play once, everything off under `prefers-reduced-motion`. A flagship page can add the showpiece layer (smooth scroll, a pinned scene, a 3D moment, a playable logo): see [`motion.md`](motion.md) §7–8.
 9. **Mobile is not an afterthought.** Tested at 360, 390, 430 and 768px with zero horizontal scroll and 44px tap targets. See [`mobile-and-qa.md`](mobile-and-qa.md).
 10. **Every claim is real.** Remove unsourced figures ("~35% accuracy", "Confidence 98.4%", "+140%") rather than decorate with them. Label illustrative numbers in mock-ups as illustrative.
 
@@ -21,7 +21,7 @@
 
 ## 2. Tokens
 
-Copy [`../../snippets/web/tokens-and-motion.css`](../../snippets/web/tokens-and-motion.css) (Tailwind v4 `@theme`).
+Copy [`../snippets/tokens-and-motion.css`](../snippets/tokens-and-motion.css) (Tailwind v4 `@theme`).
 
 | Token | Value | Use |
 |---|---|---|
@@ -64,13 +64,19 @@ Load from Google Fonts with `display=swap` and `preconnect`. Font features `'ss0
 | Component | What it does | Where |
 |---|---|---|
 | `Logo` | Mark + wordmark; the dot orbits once on hover | `ambient-web/src/components/ui.tsx` |
-| `AnimatedMark` + `AnimatedWord` | Hero logo: tile lands, ring draws, dot orbits and pings, letters rise; hover replays | [`snippets/web/motion.tsx`](../../snippets/web/motion.tsx) |
+| `AnimatedMark` + `AnimatedWord` | Hero logo: tile lands, ring draws, dot orbits and pings, letters rise; hover replays | [`snippets/motion.tsx`](../snippets/motion.tsx) |
 | `Segmented` | WAI-ARIA tabs with arrow / Home / End keys | `ui.tsx` |
 | `CountUp` | KPI counts up on scroll; final value without JS | `motion.tsx` |
 | `useScrollReveal` | `data-reveal`, `data-reveal-group` (staggered), `data-draw` (lines scale in) | `motion.tsx` |
 | `useAutoCycle` + `AutoToggle` | Chart cycles its states until touched; Pause/Play | `motion.tsx` |
 | Deck viewer modal | 1440×810 slide PNGs exported from Figma, arrows, thumbnails, swipe on phones, takeaway caption | `DeckViewerModal.tsx` |
 | Live product window | Fake app (DWSIM) where Optimaa fills values one by one, solver turns "Converged", Confirm / Replay | `Hero.tsx` |
+| `DotGrid`, `RotatingText`, `Magnet`, `Marquee` | Hero texture, cycling use-case line, buttons that lean to the cursor, routines strip | [`snippets/bits.tsx`](../snippets/bits.tsx), from React Bits. See [`components.md`](components.md) |
+| `SlideToConfirm`, `ScrollIndex`, `CopyButton` | Confirm by sliding, section rail, copy with tick | `bits.tsx`, from Kokonut UI |
+| `ParticleLogo` | Big floating logo made of particles; scatters under the cursor, bursts on click | `bits.tsx` |
+| `useSmoothScroll`, `useHeroScroll` | Lenis + GSAP ScrollTrigger page layer | [`snippets/scroll.tsx`](../snippets/scroll.tsx) |
+| `PatternScene` | Pinned Three.js interlude, noise → rows → logo | [`snippets/PatternScene.tsx`](../snippets/PatternScene.tsx) |
+| Contact card | Email, Write an email, Copy address, three reasons to write | `ContactSection.tsx`. See [`components.md`](components.md) §3 |
 
 ## 6. Accessibility Floor (Vercel Web Interface Guidelines)
 
@@ -94,3 +100,5 @@ The site carries the pitch deck. Export each Figma slide at 1440×810 to `public
 - [ ] Mobile audit passes ([`mobile-and-qa.md`](mobile-and-qa.md)).
 - [ ] Security headers on every route ([`ship-and-secure.md`](ship-and-secure.md)).
 - [ ] Screenshots taken and actually looked at, desktop and phone.
+- [ ] Security review run on every site before it is shared.
+- [ ] A table of every live link handed back at the end.

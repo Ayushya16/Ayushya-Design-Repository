@@ -25,7 +25,7 @@
 
 ## Style A: Client-Brand Story (Default for Applications)
 
-Canonical build: [`case-studies/dalberg-one-slide.md`](case-studies/dalberg-one-slide.md).
+Canonical build: [`case-studies/dalberg-one-slide.md`](../case-studies/dalberg-one-slide.md).
 
 - **Canvas:** white `#FFFFFF`.
 - **Palette:** the client's real brand colours, pulled from their website HTML/CSS (count hex frequencies; the most-used saturated colour is the accent). Example (Dalberg): maroon `#881946`, sand `#F5D59A`, darker sand `#D9A94E` for comparison bars, charcoal `#313131` / `#494949`, light `#F1F3F9`.
@@ -143,7 +143,7 @@ Figma 0–1 Color Math:
 
 ## Style D: Dark Product Deck (Startup Pitch)
 
-Canonical build: [`case-studies/optimaa-pitch-deck.md`](case-studies/optimaa-pitch-deck.md). Use for the owner's own startup decks, especially when a website carries the same deck.
+Canonical build: [`case-studies/optimaa-pitch-deck.md`](../case-studies/optimaa-pitch-deck.md). Use for the owner's own startup decks, especially when a website carries the same deck.
 
 - **Canvas:** warm moss-graphite `#1A1C18`, never pure black. Cards `#23261F` with an 8% white hairline.
 - **Palette:** off-white `#ECEAE2` headings, light warm grey body, one soft jade accent `#8BD7AA`. No blue, orange, amber, lime or purple.

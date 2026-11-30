@@ -1,0 +1,76 @@
+# Case Study: Optimaa Website
+> Canonical build for [`../references/web-design.md`](../references/web-design.md). Live at [optimaa.vercel.app](https://optimaa.vercel.app), with the flash separator simulator at [/simulator](https://optimaa.vercel.app/simulator) and a password-protected editor at `/admin`.
+> Stack: React 19, Vite 8, Tailwind v4, TypeScript, Lenis, GSAP ScrollTrigger, Three.js (lazy), Vercel (Hobby) with Functions and a private Blob store.
+
+---
+
+## 1. What Was Asked, In Order
+
+1. "Insanely improve the visual appeal" using Vercel's design guidelines, the web-design-guidelines skill, taste-skill and unslop.
+2. Put the new version on the main links.
+3. Add the pitch deck to the site; keep it in sync with Figma.
+4. Animated logo in the hero, more animation overall.
+5. Secure it, move it to a new free URL, redirect the old links.
+6. An intro on every link: white page, logo animates, the "O" moves right, site loads in.
+7. Sections 3 and 4 charts: make it obvious they are clickable with a constant animation.
+8. An admin page to edit small text and publish straight to the live site.
+9. Make sure mobile works just as well.
+10. Run a security review on every Optimaa site.
+11. Use React Bits, Watermelon UI and Kokonut UI to make the page better, "a combination of everything", plus a contact card with the email. See [`../references/components.md`](../references/components.md).
+12. A big levitating, playable logo top right to fill the white space; particles disintegrate as the mouse moves.
+13. The phone keyboard is not our idea: present it as a precedent on the site, the deck and the video.
+14. Scroll-animate the main site with Three.js, GSAP ScrollTrigger and Lenis. See [`../references/motion.md`](../references/motion.md) §7.
+15. Top-right button opens the simulator instead of the deck.
+
+## 2. Page Structure
+
+| # | Section | Exhibit |
+|---|---|---|
+| Navbar | Logo, section links, Contact, **Try the simulator** (top right) | Phone menu below 1024px: simulator first, deck under it |
+| Hero (dark) | Animated logo lockup, left-aligned headline, rotating use-case line, magnet buttons, dot grid behind, **particle logo** top right (≥1280px) | Live DWSIM window: Optimaa fills 7 values, solver shows "Converged", **slide to confirm** / Replay. Tilts into place on scroll |
+| Strip | Marquee of real routines | Follows scroll speed and direction |
+| The idea (dark, pinned) | "From noise to a routine" | Three.js particles: noise → five rows → 3D logo, one caption per state |
+| How it works | Watch → spot the repeat → set up, you confirm | Pins and steps on desktop scroll; tap and autoplay on phones |
+| Practice | How it works in practice | Before / with Optimaa cards |
+| 01 | DWSIM process simulation (B2B) | Simulator mock + "Try the live simulator" link |
+| 02 | Non-technical teams (B2B) | Cross-app sync |
+| Precedent (unnumbered) | "Your phone keyboard already does this. We did not invent it, we are taking it further" | Keyboard demo captioned as what iOS and Android already do (auto-cycles 0h → 72h), banking self-blur as the Optimaa behaviour |
+| 03 | Older and disabled users (D2C) | Home screen by time of day (auto-cycles Family video call → Games → Devotional) |
+| Principles (dark) | Count-up KPIs | |
+| Roadmap | Decision gates on a line that draws in; tap opens a detail panel | |
+| Contact | Contact card: email, Write an email, Copy address, three reasons to write | |
+| Footer | Deck viewer, email | 7 dark slides, swipe on phones |
+| Right edge | Section rail (≥1400px) | Includes an entry for every section |
+
+## 3. Unslop Pass: What Was Removed
+
+- Italic serif emphasis words → second half of the heading at 50% opacity.
+- Uppercase tracked labels → sentence case.
+- Coloured glows and amber accent → one emerald accent, neutral shadows.
+- Centred hero → left-aligned hero with a real product window.
+- Unsourced numbers → removed or labelled illustrative.
+
+## 4. Bugs Worth Remembering
+
+| Bug | Cause | Fix |
+|---|---|---|
+| Mobile menu didn't appear | Fixed panel inside a header with `backdrop-filter` (new containing block) | Render the panel outside the header |
+| Deck arrows covered slide text on phones | Overlay arrows | Arrows below the slide + swipe |
+| "Sign out" visible before login | `.ghost { display: inline-flex }` beat the `hidden` attribute | `[hidden] { display: none !important }` |
+| Admin edit not showing live | CDN cached `/api/content` | `s-maxage=2, stale-while-revalidate=5` |
+| Simulator P&ID tiny, labels spilling | `<span>` inside SVG `<text>` | `<tspan>` |
+| Sideways drags (slider, deck swipe) left the page on phones | Browser swipe-back | `overscroll-behavior-x: none` on `html` |
+| Navbar squashed on tablets | Six links | Phone menu below 1024px |
+| Phone-menu links did nothing | Lenis paused while the menu was open | `lenis.scrollTo(…, { force: true })` |
+| "Contact" jump landed ~90px off | Extra offset on top of `scroll-padding-top` | Let Lenis use the CSS padding only |
+| Section rail showed "Contact" mid-page | Unlisted sections had no owner | Map each section to the nearest listed entry above it |
+| Vercel deploy "Not authorized" | Transient | Retry once after a minute |
+
+## 5. Files to Steal
+
+All in [`../snippets/`](../snippets/): `tokens-and-motion.css`, `intro.html`, `motion.tsx`, `bits.tsx`, `scroll.tsx`, `PatternScene.tsx`, `vercel.json`, `mobile-audit.mjs`, `admin-api/`.
+
+## 6. Companion Pieces
+
+- **Pitch deck:** [`../../decks/case-studies/optimaa-pitch-deck.md`](../../decks/case-studies/optimaa-pitch-deck.md). Exported to the site's deck viewer at 1440×810.
+- **Explainer video:** [`../../decks/references/explainer-video.md`](../../decks/references/explainer-video.md). Same palette, font and logo animation as the site.

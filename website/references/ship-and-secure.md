@@ -13,7 +13,7 @@
 
 ## 2. Security Headers (every route)
 
-Copy [`../../snippets/web/vercel.json`](../../snippets/web/vercel.json). Per route group:
+Copy [`../snippets/vercel.json`](../snippets/vercel.json). Per route group:
 
 | Route | CSP highlights | Frame | Extra |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Never inline secrets in client code. A static site has no backend to reach unles
 
 ## 3. The Admin Text Editor Pattern
 
-Lets the owner fix small bits of text on the live site from a phone, with no redeploy. Code: [`../../snippets/web/admin-api/`](../../snippets/web/admin-api/).
+Lets the owner fix small bits of text on the live site from a phone, with no redeploy. Code: [`../snippets/admin-api/`](../snippets/admin-api/).
 
 **How it works**
 1. `public/content-overrides.js` (loaded with `defer` and a `data-page` name on every page) fetches `/api/content?page=<name>`, walks text nodes and replaces exact, whitespace-normalised matches. A `MutationObserver` re-applies after React renders; it disconnects while it writes. `?original=1` skips overrides.

@@ -16,7 +16,7 @@
 
 ## 2. QA Script
 
-[`../../snippets/web/mobile-audit.mjs`](../../snippets/web/mobile-audit.mjs) drives headless Chrome over CDP (no Playwright needed):
+[`../snippets/mobile-audit.mjs`](../snippets/mobile-audit.mjs) drives headless Chrome over CDP (no Playwright needed):
 
 ```bash
 node mobile-audit.mjs https://your-site.vercel.app/ out/home 390 844 6

@@ -8,10 +8,10 @@
 | Bucket | Pick when | Spec |
 |---|---|---|
 | **Professional (MBB)** | Board / client analysis, formal case comps | `references/professional-mode.md` |
-| **Mix (Professional × Funky)** | One-slide applications, consulting pitches, story + data, own startup pitch decks (Style D) | `references/mix-mode.md`, `references/case-studies/dalberg-one-slide.md` |
+| **Mix (Professional × Funky)** | One-slide applications, consulting pitches, story + data, own startup pitch decks (Style D) | `references/mix-mode.md`, `case-studies/dalberg-one-slide.md` |
 | **Funky (Poppy Brutalism)** | Fests, creative pitches, youth audiences | Sections 1–3 below, `references/funky-poppy-mode.md` |
 
-Whatever the bucket, these always apply (full list in `references/taste-profile.md`):
+Whatever the bucket, these always apply (full list in `../taste-profile.md`):
 1. Story before solution when the ask is perspective. Micro → macro → application, read left to right, no arrows, no numbered column badges.
 2. Dotted outline boxes (`dashPattern [2,4]`, no fill), not tinted boxes. One solid accent block max.
 3. Dense but aligned to one grid; no empty pockets.

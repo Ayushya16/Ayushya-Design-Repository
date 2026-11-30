@@ -232,3 +232,45 @@ a:hover .logo-dot, a:focus-visible .logo-dot { animation: dot-orbit .9s cubic-be
 @keyframes halo { 0% { transform: scale(.7); opacity: .5; } 100% { transform: scale(2.4); opacity: 0; } }
 .pulse-halo { transform-box: fill-box; transform-origin: center; animation: halo 1.8s ease-out infinite; }
 @media (prefers-reduced-motion: reduce) { .pulse-halo { animation: none; opacity: 0; } }
+
+/* ---------- Interaction pieces (snippets/bits.tsx) ---------- */
+/* Sideways drags (slide to confirm, deck swipe, marquee) must not trigger the browser's swipe-back */
+html { overscroll-behavior-x: none; }
+
+@media (pointer: fine) {
+  html { overscroll-behavior-y: none; }
+}
+
+/* ---------- Rotating text (React Bits) ---------- */
+@keyframes rot-up { from { opacity: 0; transform: translateY(70%); } to { opacity: 1; transform: none; } }
+.rot-word > span { display: inline-block; animation: rot-up .55s var(--ease-out-expo) both; }
+
+/* ---------- Marquee (React Bits Logo Loop) ---------- */
+@keyframes marquee { to { transform: translateX(calc(-50% - 6px)); } }
+.marquee { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-track { animation: marquee linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+
+/* ---------- Magnet ---------- */
+.magnet { transition: transform .35s var(--ease-out-expo); will-change: transform; }
+
+/* ---------- Scroll index: reads on dark and light sections ---------- */
+.scroll-index { mix-blend-mode: difference; }
+
+/* ---------- Animated list rows (React Bits Animated List) ---------- */
+@keyframes row-in { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+.row-in { animation: row-in .5s var(--ease-out-expo) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none !important; }
+  .marquee { overflow-x: auto; }
+  .rot-word > span, .row-in { animation: none !important; }
+  .magnet { transition: none; }
+}
+
+.dots-dark {
+  background-image: radial-gradient(rgb(255 255 255 / 0.09) 1px, transparent 1px);
+  background-size: 18px 18px;
+  -webkit-mask-image: linear-gradient(135deg, #000, transparent 75%);
+  mask-image: linear-gradient(135deg, #000, transparent 75%);
+}

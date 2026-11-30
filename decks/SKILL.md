@@ -1,6 +1,6 @@
 ---
-name: presentation-deck-design-system
-description: "Master design system, typography matrix, layout patterns, and technical guidelines for designing world-class presentation decks via Figma Plugin API (use_figma) or code. Covers three distinct design archetypes: Professional (MBB / Strategy Consulting / Corporate / Executive), Mix (Professional rigour with personal / editorial personality: client-brand story slides, dark data stories, The Ken editorial), and Funky (Poppy Brutalism / Creative / High Energy). Use whenever the user asks to design, style, review, or code presentation slides, pitch decks, or visual artifacts. Also covers the owner's website taste: landing pages, motion (intro and logo animations, scroll reveals, auto-cycling interactive charts), mobile QA, and Vercel hosting with security headers and an admin text editor. Use for designing, redesigning, animating, reviewing or shipping a website."
+name: ayushya-decks
+description: "Master design system, typography matrix, layout patterns, and technical guidelines for designing world-class presentation decks via Figma Plugin API (use_figma) or code. Covers three distinct design archetypes: Professional (MBB / Strategy Consulting / Corporate / Executive), Mix (Professional rigour with personal / editorial personality: client-brand story slides, dark data stories, The Ken editorial), and Funky (Poppy Brutalism / Creative / High Energy). Use whenever the user asks to design, style, review, or code presentation slides, pitch decks, or visual artifacts. Also covers explainer videos built from the same deck style. For websites use ../website/SKILL.md."
 ---
 
 # Presentation Deck Design System & Universal Figma MCP Skill
@@ -11,24 +11,13 @@ A universal, project-agnostic design system and AI skill for creating high-impac
 
 ## 🌐 Building a Website Instead?
 
-Same taste, different medium. Read [references/taste-profile.md](references/taste-profile.md) and [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) first, then:
-
-| File | Read when |
-|---|---|
-| [references/web/web-design.md](references/web/web-design.md) | **Always for web.** Palette, type, layout, components, accessibility floor, done checklist. |
-| [references/web/motion.md](references/web/motion.md) | Intro sequence, logo animation, scroll reveals, auto-cycling charts. |
-| [references/web/mobile-and-qa.md](references/web/mobile-and-qa.md) | Before calling any site done. Mobile rules and the headless-Chrome audit. |
-| [references/web/ship-and-secure.md](references/web/ship-and-secure.md) | Deploying to Vercel, security headers, the `/admin` text editor. |
-| [references/case-studies/optimaa-website.md](references/case-studies/optimaa-website.md) | Worked example of all of the above. |
-| [snippets/web/](snippets/web/) | Code to copy: tokens CSS, intro HTML, React motion hooks, `vercel.json`, audit script, admin API. |
-
-The rest of this file is about decks.
+Use [`../website/SKILL.md`](../website/SKILL.md). Same taste profile, different medium.
 
 ---
 
 ## 📌 READ FIRST: The Owner's Taste Profile
 
-Before designing anything, read [references/taste-profile.md](references/taste-profile.md). It records what the owner actually likes and rejects, learned from real feedback rounds, and it **overrides** the generic mode defaults below when they conflict. Then read [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) for writing and stat rules.
+Before designing anything, read [../taste-profile.md](../taste-profile.md). It records what the owner actually likes and rejects, learned from real feedback rounds, and it **overrides** the generic mode defaults below when they conflict. Then read [../copy-and-data-integrity.md](../copy-and-data-integrity.md) for writing and stat rules.
 
 Short version:
 1. Story before solution. Micro → macro → application, read left to right, no arrows.
@@ -72,7 +61,7 @@ Human presentation designers, C-suite executives, and pitch judges immediately s
 When prompting an AI agent, specify the desired archetype:
 
 ```text
-"Design this deck in [Professional | Mix | Funky] mode. Read references/taste-profile.md first. Ensure zero AI tells."
+"Design this deck in [Professional | Mix | Funky] mode. Read ../taste-profile.md first. Ensure zero AI tells."
 ```
 
 | Mode | Target Audience & Tone | Primary Visual Identifiers | Key Fonts |
@@ -94,7 +83,7 @@ Refer to these exact benchmarks when designing or reviewing layouts:
    - **Characteristics:** Standalone analytical briefing books, Barbara Minto's Pyramid Principle (SCQA), complete-sentence Action Titles, Lead-In Callout containers, 20 Core Consulting Archetypes (EBITDA bridge, 2x2 matrix, MACC curve, value chains, Harvey balls), and strict source attribution.
 
 2. **Mix / Client-Brand Story (Consulting Application One-Slider, the canonical Mix build):**
-   - **Knowledge Base:** [references/mix-mode.md](references/mix-mode.md) and [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md)
+   - **Knowledge Base:** [references/mix-mode.md](references/mix-mode.md) and [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md)
    - **URL:** [Figma: Options 6 to 9](https://www.figma.com/design/1p4O9Xtf2EhLWWKN5dXefx) (Option 9 is final; Options 6–7 show the Dark Data Story style)
    - **Characteristics:** Problem-stating claim title, three equal panels (what I saw → the bigger picture → what I did and think), dotted outline boxes, hero stat, grouped bar chart with legend, stat tiles with comparisons and sources, news headline cards with real logos, white-circle outline icons, one story illustration, activist quote, link to a one-page note.
 
@@ -161,7 +150,7 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 
 ### Mode 2: Mix (Professional × Funky)
 
-> Three styles. **A. Client-Brand Story** (default for applications and consulting one-sliders) and **B. Dark Data Story** are fully specified in [references/mix-mode.md](references/mix-mode.md), with a worked build in [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md). **Style C: Editorial (*The Ken*)** is summarised below.
+> Three styles. **A. Client-Brand Story** (default for applications and consulting one-sliders) and **B. Dark Data Story** are fully specified in [references/mix-mode.md](references/mix-mode.md), with a worked build in [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md). **Style C: Editorial (*The Ken*)** is summarised below.
 
 #### Style C: Editorial (*The Ken* / Investigative Tech)
 
@@ -242,13 +231,14 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 
 | File | Read when |
 |---|---|
-| [references/taste-profile.md](references/taste-profile.md) | **Always, first.** Owner's likes, dislikes, working preferences. |
-| [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) | Writing any slide or doc text, or using any number. |
+| [../taste-profile.md](../taste-profile.md) | **Always, first.** Owner's likes, dislikes, working preferences. |
+| [../copy-and-data-integrity.md](../copy-and-data-integrity.md) | Writing any slide or doc text, or using any number. |
 | [references/professional-mode.md](references/professional-mode.md) | Professional / MBB decks. |
 | [references/mix-mode.md](references/mix-mode.md) | Mix decks: Client-Brand Story, Dark Data Story, Editorial, Dark Product Deck. |
-| [references/case-studies/optimaa-pitch-deck.md](references/case-studies/optimaa-pitch-deck.md) | A startup pitch deck, a dark deck, or a deck that also appears on a website. |
+| [case-studies/optimaa-pitch-deck.md](case-studies/optimaa-pitch-deck.md) | A startup pitch deck, a dark deck, or a deck that also appears on a website. |
 | [references/funky-poppy-mode.md](references/funky-poppy-mode.md) | Funky / Poppy Brutalism decks. |
-| [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
+| [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
 | [references/typography-and-fonts.md](references/typography-and-fonts.md) | Choosing or pairing fonts. |
 | [references/figma-mcp-guide.md](references/figma-mcp-guide.md) | Building in Figma via `use_figma`. |
-| [references/web/web-design.md](references/web/web-design.md) | Any website work (see the section at the top). |
+| [references/explainer-video.md](references/explainer-video.md) | An animated explainer or promo video for a deck or product. |
+| [../website/SKILL.md](../website/SKILL.md) | Any website work. |
