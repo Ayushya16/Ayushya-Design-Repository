@@ -1,0 +1,42 @@
+<!-- Intro: white screen, mark pops in, ring draws, dot orbits, the word unrolls so the mark slides right, overlay fades at 2.05s.
+     Paste the <style> into <head> and the #intro div as the first child of <body>. Delay page entrance animations by ~2.1s.
+     Swap the 7 letter spans and the SVG for your own brand; keep one animation-delay per letter (+0.04s each). -->
+    <style>
+    /* ---------- Intro: white screen, mark draws, mark slides right as the word unrolls, then the page appears ---------- */
+    #intro { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: #ffffff; pointer-events: none;
+      animation: intro-out .7s 2.05s cubic-bezier(.65,0,.35,1) forwards; }
+    #intro .intro-stage { display: inline-flex; align-items: center; animation: intro-lift .7s 2.05s cubic-bezier(.65,0,.35,1) forwards; }
+    #intro .intro-word { display: inline-block; overflow: hidden; max-width: 0; white-space: nowrap; padding-right: 0;
+      font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 600; font-size: 64px; letter-spacing: -0.035em; line-height: 1.15; color: #0a0a0a;
+      animation: intro-unroll .75s 1.05s cubic-bezier(.22,1,.36,1) forwards; }
+    #intro .intro-word span { display: inline-block; opacity: 0; transform: translateX(18px); animation: intro-letter .5s cubic-bezier(.22,1,.36,1) forwards; }
+    #intro .intro-word span:nth-child(1) { animation-delay: 1.10s; } #intro .intro-word span:nth-child(2) { animation-delay: 1.14s; }
+    #intro .intro-word span:nth-child(3) { animation-delay: 1.18s; } #intro .intro-word span:nth-child(4) { animation-delay: 1.22s; }
+    #intro .intro-word span:nth-child(5) { animation-delay: 1.26s; } #intro .intro-word span:nth-child(6) { animation-delay: 1.30s; }
+    #intro .intro-word span:nth-child(7) { animation-delay: 1.34s; }
+    #intro .intro-mark { width: 76px; height: 76px; flex-shrink: 0; overflow: visible; }
+    #intro .im-bg { transform-box: fill-box; transform-origin: center; animation: intro-pop .7s cubic-bezier(.22,1,.36,1) both; }
+    #intro .im-ring { stroke-dasharray: 48; stroke-dashoffset: 48; animation: intro-draw .8s .25s cubic-bezier(.22,1,.36,1) forwards; }
+    #intro .im-orbit { transform-box: view-box; transform-origin: 16px 16px; animation: intro-orbit 1s .3s cubic-bezier(.22,.9,.24,1) both; }
+    #intro .im-dot { transform-box: fill-box; transform-origin: center; animation: intro-dot .35s .3s ease-out both; }
+    @keyframes intro-pop { from { opacity: 0; transform: scale(.4) rotate(-20deg); } to { opacity: 1; transform: none; } }
+    @keyframes intro-draw { to { stroke-dashoffset: 0; } }
+    @keyframes intro-orbit { from { transform: rotate(-360deg); } to { transform: rotate(0deg); } }
+    @keyframes intro-dot { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: none; } }
+    @keyframes intro-unroll { to { max-width: 6em; padding-right: 20px; } }
+    @keyframes intro-letter { to { opacity: 1; transform: none; } }
+    @keyframes intro-lift { to { transform: translateY(-14px) scale(.96); opacity: 0; } }
+    @keyframes intro-out { to { opacity: 0; visibility: hidden; } }
+    @media (max-width: 600px) { #intro .intro-word { font-size: 44px; } #intro .intro-mark { width: 54px; height: 54px; } }
+    @media (prefers-reduced-motion: reduce) { #intro { display: none; } }
+    </style>
+  <div id="intro" aria-hidden="true">
+    <div class="intro-stage">
+      <span class="intro-word"><span>O</span><span>p</span><span>t</span><span>i</span><span>m</span><span>a</span><span>a</span></span>
+      <svg class="intro-mark" viewBox="0 0 32 32">
+        <rect class="im-bg" width="32" height="32" rx="8" fill="#0a0a0a"/>
+        <circle class="im-ring" cx="16" cy="16" r="7.5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" transform="rotate(-90 16 16)"/>
+        <g class="im-orbit"><circle class="im-dot" cx="23.2" cy="9" r="2.6" fill="#34d399"/></g>
+      </svg>
+    </div>
+  </div>

@@ -1,6 +1,6 @@
 # Mode 2: Mix (Professional Rigour × Funky Personality)
 > The middle bucket. Consulting-grade evidence (claim titles, real sourced data, charts, alignment) carried by a personal or narrative voice (stories, illustrations, icons, dotted boxes, quotes, news cards, characterful fonts).
-> Formerly "Medium (Editorial)". Three proven styles live here: **A. Client-Brand Story** (default), **B. Dark Data Story**, **C. Editorial (The Ken)**.
+> Formerly "Medium (Editorial)". Four proven styles live here: **A. Client-Brand Story** (default), **B. Dark Data Story**, **C. Editorial (The Ken)**, **D. Dark Product Deck** (startup pitch).
 > Read `taste-profile.md` first; it overrides anything below.
 
 ---
@@ -138,3 +138,18 @@ Figma 0–1 Color Math:
 - **Do:** Use solid red pill labels (`WHAT CLAIMANTS TOLD US`, `WHERE IT LANDED`, `WHAT COULD KILL IT`) to create immediate visual anchors.
 - **Do:** Frame takeaways as memorable philosophical maxims in quotation marks at the bottom of the slide.
 - **Don't:** Use random neon colors (lime, purple, cyan); keep strictly to the newspaper palette: warm paper, crimson red, charcoal, subtle mint/rose status tints.
+
+---
+
+## Style D: Dark Product Deck (Startup Pitch)
+
+Canonical build: [`case-studies/optimaa-pitch-deck.md`](case-studies/optimaa-pitch-deck.md). Use for the owner's own startup decks, especially when a website carries the same deck.
+
+- **Canvas:** warm moss-graphite `#1A1C18`, never pure black. Cards `#23261F` with an 8% white hairline.
+- **Palette:** off-white `#ECEAE2` headings, light warm grey body, one soft jade accent `#8BD7AA`. No blue, orange, amber, lime or purple.
+- **Type:** the product's web fonts (Optimaa: Geist + Geist Mono) so deck and site match. Titles 42px, body 16–21px.
+- **Titles:** one line that states the problem, second half in grey. Jade keyword highlights that tell the story on their own.
+- **Logo:** big lockup on the cover (64px mark, 44px wordmark); mark + wordmark top-right on every other slide; page number bottom-right.
+- **Exhibits:** real product mock-ups in darker panels (app window, phone); charts in off-white and greys with jade only on the figure that matters.
+- **Texture:** low-opacity geometric shapes spread across the slide. No squiggles, no glows.
+- **Shared Mix invariants still apply** except the three-panel story arc: a pitch flows slide by slide (problem → how it works → use cases → why now → proof and plan → next).

@@ -71,4 +71,21 @@
 |---|---|---|
 | Board / MBB-style analysis, case comp with a client problem | **Professional** | Action titles, MECE, sources. Still apply rules 3–9. |
 | One-slide application, personal story + data, consulting firm with its own brand | **Mix** | Professional rigour + personal story, illustration, icons, dotted boxes. Canonical: `case-studies/dalberg-one-slide.md`. |
+| Own startup pitch deck, especially one also shown on the website | **Mix · Style D** | Dark but not black, one jade accent, logo prominent. Canonical: `case-studies/optimaa-pitch-deck.md`. |
 | Fest, creative pitch, youth audience | **Funky** | Saturated cards and energy. Still no em dashes, no fake data, aligned grid. |
+
+---
+
+## 6. Likes Added From the Optimaa Deck and Site
+
+- **Dark means dark grey or moss, not black.** And never the AI-slop pairs: blue + orange, purple gradients, amber glows.
+- **The logo is prominent.** Big on the cover and the hero, present on every slide, animated on the website.
+- **Old versions go once a final is picked.** Iterate as `Option N` / `vN`, then delete the losers and rename the winner cleanly (`Optimaa · 01`…).
+- **Keyword highlights that tell the story when skimmed.**
+- **The deck lives on the website too**, exported at 1440×810, and the two never drift.
+- **Things that can be clicked must look clickable**: constant gentle motion until touched.
+- **Mobile must work as well as desktop**, verified, not assumed.
+
+## 7. Websites
+
+The website half of this system lives in [`web/web-design.md`](web/web-design.md), with [`web/motion.md`](web/motion.md), [`web/mobile-and-qa.md`](web/mobile-and-qa.md) and [`web/ship-and-secure.md`](web/ship-and-secure.md). Sections 1–4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply there too.

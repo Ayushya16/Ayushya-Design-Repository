@@ -32,7 +32,8 @@ The owner checks copy with AI detectors and rejects text that reads as generated
 5. **Give the population.** "Women aged 20–24 married before 18: 41% Bihar vs 23% India." Age band, place and comparison all present.
 6. **Captions must match the number.** 41% is "roughly two in every five", not "close to even odds".
 7. **Check dates on sources.** An article from 2012 cannot back a 2024 claim. Exclude stale pieces.
-8. **News headlines verbatim.** Copy the headline exactly, with outlet and publication date, and hyperlink it.
+8. **Websites and mock-ups count.** A number inside a product mock-up, a badge ("Confidence 98.4%") or a hero stat is still a claim. Source it, label it `illustrative`, or cut it.
+9. **News headlines verbatim.** Copy the headline exactly, with outlet and publication date, and hyperlink it.
 
 ## 4. One-Page Notes (Linked Docs)
 

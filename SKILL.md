@@ -1,11 +1,28 @@
 ---
 name: presentation-deck-design-system
-description: "Master design system, typography matrix, layout patterns, and technical guidelines for designing world-class presentation decks via Figma Plugin API (use_figma) or code. Covers three distinct design archetypes: Professional (MBB / Strategy Consulting / Corporate / Executive), Mix (Professional rigour with personal / editorial personality: client-brand story slides, dark data stories, The Ken editorial), and Funky (Poppy Brutalism / Creative / High Energy). Use whenever the user asks to design, style, review, or code presentation slides, pitch decks, or visual artifacts."
+description: "Master design system, typography matrix, layout patterns, and technical guidelines for designing world-class presentation decks via Figma Plugin API (use_figma) or code. Covers three distinct design archetypes: Professional (MBB / Strategy Consulting / Corporate / Executive), Mix (Professional rigour with personal / editorial personality: client-brand story slides, dark data stories, The Ken editorial), and Funky (Poppy Brutalism / Creative / High Energy). Use whenever the user asks to design, style, review, or code presentation slides, pitch decks, or visual artifacts. Also covers the owner's website taste: landing pages, motion (intro and logo animations, scroll reveals, auto-cycling interactive charts), mobile QA, and Vercel hosting with security headers and an admin text editor. Use for designing, redesigning, animating, reviewing or shipping a website."
 ---
 
 # Presentation Deck Design System & Universal Figma MCP Skill
 
 A universal, project-agnostic design system and AI skill for creating high-impact presentation decks. This skill allows any AI assistant to immediately understand and execute slides across three distinct visual archetypes: **Professional (MBB / Corporate)**, **Mix (Professional × Funky)**, and **Funky (Poppy Brutalism)**.
+
+---
+
+## 🌐 Building a Website Instead?
+
+Same taste, different medium. Read [references/taste-profile.md](references/taste-profile.md) and [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) first, then:
+
+| File | Read when |
+|---|---|
+| [references/web/web-design.md](references/web/web-design.md) | **Always for web.** Palette, type, layout, components, accessibility floor, done checklist. |
+| [references/web/motion.md](references/web/motion.md) | Intro sequence, logo animation, scroll reveals, auto-cycling charts. |
+| [references/web/mobile-and-qa.md](references/web/mobile-and-qa.md) | Before calling any site done. Mobile rules and the headless-Chrome audit. |
+| [references/web/ship-and-secure.md](references/web/ship-and-secure.md) | Deploying to Vercel, security headers, the `/admin` text editor. |
+| [references/case-studies/optimaa-website.md](references/case-studies/optimaa-website.md) | Worked example of all of the above. |
+| [snippets/web/](snippets/web/) | Code to copy: tokens CSS, intro HTML, React motion hooks, `vercel.json`, audit script, admin API. |
+
+The rest of this file is about decks.
 
 ---
 
@@ -61,7 +78,7 @@ When prompting an AI agent, specify the desired archetype:
 | Mode | Target Audience & Tone | Primary Visual Identifiers | Key Fonts |
 |---|---|---|---|
 | **1. Professional (MBB / Corporate)** | C-suite, MBB strategy consulting (McKinsey/BCG/Bain), boards, formal enterprise case comps. | Standalone analytical read-aheads, complete-sentence Action Titles, Lead-In Callout boxes, MECE 2–4 column cards, hairline borders (`#E2E8F0`), Harvey Balls, explicit data sources (`#64748B`). Midnight Navy `#0A192F` and Crisp White `#FFFFFF`. | Inter, Plus Jakarta Sans, Merriweather, Georgia |
-| **2. Mix (Professional × Funky)** | One-slide applications, consulting / development-sector pitches, case competitions, narrative pitches that need proof *and* a point of view. | **A. Client-Brand Story** (default): client's real palette (e.g. maroon `#881946` + sand `#F5D59A`), 3 equal story panels, dotted boxes, hero stat, grouped bar chart, news logo cards, outline icons, one illustration, real quote. **B. Dark Data Story:** charcoal-teal gradient, ivory text, amber stats, blue headings. **C. Editorial (The Ken):** newspaper off-white `#FDFBF7`, crimson `#E5252A`, workflow cards, dashed principle boxes. | A: client typeface (Funnel Display/Sans). B: Manrope, Space Grotesk, IBM Plex Sans, Spline Sans Mono. C: Space Grotesk, Plus Jakarta Sans, JetBrains Mono |
+| **2. Mix (Professional × Funky)** | One-slide applications, consulting / development-sector pitches, case competitions, narrative pitches that need proof *and* a point of view. | **A. Client-Brand Story** (default): client's real palette (e.g. maroon `#881946` + sand `#F5D59A`), 3 equal story panels, dotted boxes, hero stat, grouped bar chart, news logo cards, outline icons, one illustration, real quote. **B. Dark Data Story:** charcoal-teal gradient, ivory text, amber stats, blue headings. **C. Editorial (The Ken):** newspaper off-white `#FDFBF7`, crimson `#E5252A`, workflow cards, dashed principle boxes. **D. Dark Product Deck:** moss-graphite `#1A1C18`, off-white text, one jade accent `#8BD7AA`, logo on every slide. | A: client typeface (Funnel Display/Sans). B: Manrope, Space Grotesk, IBM Plex Sans, Spline Sans Mono. C: Space Grotesk, Plus Jakarta Sans, JetBrains Mono |
 | **3. Funky (Poppy Brutalism)** | Youth festivals, creative agencies, cultural showcases, dynamic branding, high-energy startup pitches. | Atmospheric tinted canvases (`#F2FAF0`, `#FDF5EE`, etc.), hyper-saturated solid cards (Lime `#A1FF5F`, Cyan `#00F0FF`, Tangerine `#FFA048`), pure black text, background art splatters (45%–65% opacity), anti-whitespace density. | Space Grotesk Bold, Inter Extra Bold, Plus Jakarta Sans Bold, JetBrains Mono Bold |
 
 ---
@@ -228,8 +245,10 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 | [references/taste-profile.md](references/taste-profile.md) | **Always, first.** Owner's likes, dislikes, working preferences. |
 | [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) | Writing any slide or doc text, or using any number. |
 | [references/professional-mode.md](references/professional-mode.md) | Professional / MBB decks. |
-| [references/mix-mode.md](references/mix-mode.md) | Mix decks: Client-Brand Story, Dark Data Story, Editorial. |
+| [references/mix-mode.md](references/mix-mode.md) | Mix decks: Client-Brand Story, Dark Data Story, Editorial, Dark Product Deck. |
+| [references/case-studies/optimaa-pitch-deck.md](references/case-studies/optimaa-pitch-deck.md) | A startup pitch deck, a dark deck, or a deck that also appears on a website. |
 | [references/funky-poppy-mode.md](references/funky-poppy-mode.md) | Funky / Poppy Brutalism decks. |
 | [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
 | [references/typography-and-fonts.md](references/typography-and-fonts.md) | Choosing or pairing fonts. |
 | [references/figma-mcp-guide.md](references/figma-mcp-guide.md) | Building in Figma via `use_figma`. |
+| [references/web/web-design.md](references/web/web-design.md) | Any website work (see the section at the top). |

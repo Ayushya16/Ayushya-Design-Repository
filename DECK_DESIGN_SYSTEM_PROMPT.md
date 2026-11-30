@@ -8,7 +8,7 @@
 | Bucket | Pick when | Spec |
 |---|---|---|
 | **Professional (MBB)** | Board / client analysis, formal case comps | `references/professional-mode.md` |
-| **Mix (Professional × Funky)** | One-slide applications, consulting pitches, story + data | `references/mix-mode.md`, `references/case-studies/dalberg-one-slide.md` |
+| **Mix (Professional × Funky)** | One-slide applications, consulting pitches, story + data, own startup pitch decks (Style D) | `references/mix-mode.md`, `references/case-studies/dalberg-one-slide.md` |
 | **Funky (Poppy Brutalism)** | Fests, creative pitches, youth audiences | Sections 1–3 below, `references/funky-poppy-mode.md` |
 
 Whatever the bucket, these always apply (full list in `references/taste-profile.md`):
