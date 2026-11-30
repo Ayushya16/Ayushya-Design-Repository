@@ -37,12 +37,14 @@ Lesson: keep `Option N` / `vN` copies while iterating (taste profile §4), and *
 ## 3. Slide Flow
 
 1. **Cover:** big lockup, one-line promise (pre-fills, you confirm).
-2. **Problem:** engineers retype the same DWSIM setup; live-looking DWSIM window with staged values.
-3. **How it learns:** 2–3 days of watching, learning curve.
-4. **Use cases:** process simulation (B2B first), company teams, adaptive phone keyboard (figure labelled illustrative), elderly and disabled users.
-5. **Why now / market:** the one external stat, verified: 149M Indians aged 60+ in 2022, 347M by 2050 ([UNFPA India Ageing Report 2023](https://india.unfpa.org/sites/default/files/pub-pdf/iar_2023_rgb_web.pdf)).
-6. **Proof and plan:** proof-of-concept solver residual, ₹5 lakh grant split and its 50/30/20 release.
-7. **What happens next:** decision cards.
+2. **Use case 1, process simulation (B2B first):** engineers retype the same DWSIM setup; live-looking DWSIM window with staged values, solver residual.
+3. **Use case 2, non-technical teams (B2B):** a launch hops across 4 to 6 tools; discovery gates before integrations.
+4. **Already on your phone (the precedent, not a use case):** iOS and Android keyboards already adapt to the next letter without a prompt. Labelled "Not our idea, but proof the idea works"; the keyboard mock-up is footnoted as not an Optimaa feature.
+5. **Use case 3, older and disabled users (D2C):** the one external stat, verified: 149M Indians aged 60+ in 2022, 347M by 2050 ([UNFPA India Ageing Report 2023](https://india.unfpa.org/sites/default/files/pub-pdf/iar_2023_rgb_web.pdf)).
+6. **How we build:** four rules with checkable numbers.
+7. **What happens next:** decision cards, six-month plan, ₹5 lakh grant split and its 50/30/20 release.
+
+Lesson: an existing feature that proves your idea (here, adaptive phone keyboards) is a precedent, not a use case. Label it as someone else's work on every surface: deck, site and video.
 
 ## 4. Content Integrity Calls
 

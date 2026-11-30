@@ -24,8 +24,8 @@
 | Practice | How it works in practice | Before / with Optimaa cards |
 | 01 | DWSIM process simulation (B2B) | Simulator mock + "Try the live simulator" link |
 | 02 | Non-technical teams (B2B) | Cross-app sync |
-| 03 | Personal mobile | Adaptive keyboard, learning over hours (auto-cycles 24h → 48h → 0h) |
-| 04 | Older and disabled users (D2C) | Home screen by time of day (auto-cycles Family video call → Games → Devotional) |
+| Precedent (unnumbered) | Already on iOS and Android, not our idea | Keyboard demo of what phones already do, how Optimaa would learn (auto-cycles 0h → 24h → 48h → 72h), banking self-blur |
+| 03 | Older and disabled users (D2C) | Home screen by time of day (auto-cycles Family video call → Games → Devotional) |
 | Principles (dark) | Count-up KPIs | |
 | Roadmap | Decision gates on a line that draws in; tap opens a detail panel | |
 | Footer | Deck viewer button | 7 dark slides, swipe on phones |
