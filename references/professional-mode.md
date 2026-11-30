@@ -240,3 +240,18 @@ Before exporting or approving a slide in Professional Mode, verify:
 - [ ] Are all metrics accompanied by units, baselines, and timeframes?
 - [ ] Are data sources and methodologies explicitly cited in the bottom footer?
 - [ ] Are all generic AI design tropes (electric blue fills, top colored bars, sparkle tags, em-dashes) completely absent?
+
+---
+
+## 9. Owner Overrides for Professional Mode
+
+These come from `taste-profile.md` and real feedback; they apply on top of the MBB standard above.
+
+- **Client brand beats the default navy.** When the deck is for a named firm or client, replace the slate/navy palette with their real brand colours (pull hex codes from their website HTML; the most frequent saturated colour is the accent). Keep the MBB structure.
+- **Lead-in containers can be dotted outlines** (`dashPattern [2,4]`, no fill) instead of slate fills. Avoid pastel tints.
+- **Every metric shows its comparison** (vs benchmark, vs other group, vs prior year), ideally as a grouped bar or mini bar, with the source on the tile.
+- **Describe effects precisely:** "Gap reduced by 32%", not "+32%"; "narrowed", not "closed".
+- **Icons are allowed** in Professional mode if they are small, outline style, consistent, and sit beside labels. No decorative clip-art.
+- **No arrows or chevrons between story panels** when the slide is narrative; chevrons stay for true process flows only.
+- **Headings:** Action titles stay as full sentences. Panel and section headings use Title Case.
+- **Before shipping:** run the em-dash check and the stat-integrity list in `copy-and-data-integrity.md`.

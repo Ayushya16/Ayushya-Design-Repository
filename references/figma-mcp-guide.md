@@ -179,3 +179,55 @@ function createHighlight(name, kickerText, titleText, descText, x, width, color)
   return hl;
 }
 ```
+
+---
+
+## 3. Owner Workflow Rules
+
+1. **Duplicate, never disrupt.** `const copy = original.clone(); copy.x = original.x + original.width + 200; copy.name = 'Option N';` Work only on the copy. Keep earlier options untouched.
+2. **Make room by compacting**, not deleting: shrink gaps, tighten line heights, reduce chart height, before removing any content.
+3. **Screenshot after every change** and check bottoms of text against container bottoms (e.g. description bottom 507 < tile bottom 518).
+4. **Report new IDs** of every node created so later edits can target them.
+
+## 4. Recipes Learned the Hard Way
+
+### Dotted outline box
+```javascript
+box.fills = [];
+box.strokes = [{ type: 'SOLID', color: ACCENT, opacity: 0.6 }];
+box.strokeWeight = 1;
+box.dashPattern = [2, 4];
+box.cornerRadius = 6;
+```
+
+### Emphasise one word
+```javascript
+const i = t.characters.indexOf('can’t');
+t.setRangeFontName(i, i + 5, { family: 'Funnel Sans', style: 'SemiBold' });
+t.setRangeFills(i, i + 5, [{ type: 'SOLID', color: ACCENT }]);
+```
+
+### Hyperlink a text range
+```javascript
+t.setRangeHyperlink(start, end, { type: 'URL', value: 'https://...' });
+t.setRangeTextDecoration(start, end, 'UNDERLINE');
+```
+
+### Outline icon in a circle
+Build the glyph as SVG and import with `figma.createNodeFromSvg(svg)`: white circle, 1.5px accent ring, accent stroke glyph. Group circle + glyph. Keep one size (e.g. 28–38px) across the slide.
+
+### Clean logo import (news outlets, partner logos)
+1. Get the real logo file (Wikimedia PNG/SVG, or decode the base64 image embedded in the outlet's own SVG). Never redraw a logo.
+2. Create placeholder rectangles sized to the logo's aspect ratio inside each card.
+3. Call `upload_assets` with those `nodeIds` and `scaleMode: 'FIT'`, then POST the files (multipart) to the returned upload URLs.
+4. Screenshot to confirm no stretching or cropping.
+
+### Complex SVGs (e.g. a university crest)
+Import the full SVG with `createNodeFromSvg`. Do not simplify paths or drop ring text; a simplified logo gets rejected.
+
+### Illustrations
+`generate_vector_illustration` spends Figma AI credits. Use it once, for one story-carrying image, and tell the owner it is AI-generated.
+
+### Errors seen
+- `node.fill: no such property` → use `fills` (array). Re-run idempotent scripts without the bad line.
+- Unloaded font errors → load every style present via `getStyledTextSegments(['fontName'])` first.

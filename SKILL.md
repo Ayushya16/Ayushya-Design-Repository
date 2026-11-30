@@ -1,11 +1,27 @@
 ---
 name: presentation-deck-design-system
-description: "Master design system, typography matrix, layout patterns, and technical guidelines for designing world-class presentation decks via Figma Plugin API (use_figma) or code. Covers three distinct design archetypes: Professional (MBB / Strategy Consulting / Corporate / Executive), Medium (Editorial / The Ken / Tech Product), and Funky (Poppy Brutalism / Creative / High Energy). Use whenever the user asks to design, style, review, or code presentation slides, pitch decks, or visual artifacts."
+description: "Master design system, typography matrix, layout patterns, and technical guidelines for designing world-class presentation decks via Figma Plugin API (use_figma) or code. Covers three distinct design archetypes: Professional (MBB / Strategy Consulting / Corporate / Executive), Mix (Professional rigour with personal / editorial personality: client-brand story slides, dark data stories, The Ken editorial), and Funky (Poppy Brutalism / Creative / High Energy). Use whenever the user asks to design, style, review, or code presentation slides, pitch decks, or visual artifacts."
 ---
 
 # Presentation Deck Design System & Universal Figma MCP Skill
 
-A universal, project-agnostic design system and AI skill for creating high-impact presentation decks. This skill allows any AI assistant to immediately understand and execute slides across three distinct visual archetypes: **Professional (MBB / Corporate)**, **Medium (Editorial)**, and **Funky (Poppy Brutalism)**.
+A universal, project-agnostic design system and AI skill for creating high-impact presentation decks. This skill allows any AI assistant to immediately understand and execute slides across three distinct visual archetypes: **Professional (MBB / Corporate)**, **Mix (Professional × Funky)**, and **Funky (Poppy Brutalism)**.
+
+---
+
+## 📌 READ FIRST: The Owner's Taste Profile
+
+Before designing anything, read [references/taste-profile.md](references/taste-profile.md). It records what the owner actually likes and rejects, learned from real feedback rounds, and it **overrides** the generic mode defaults below when they conflict. Then read [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) for writing and stat rules.
+
+Short version:
+1. Story before solution. Micro → macro → application, read left to right, no arrows.
+2. Dotted outline boxes (`dashPattern [2,4]`), not tinted boxes. One solid accent block max.
+3. Dense but aligned on a shared grid. No empty pockets.
+4. Every number has a comparison and an on-slide source. No stat repeated. Real facts only.
+5. Visible, consistent outline icons. One emphasised word in the accent colour.
+6. Big claim title (≈38px) that states the problem. Title Case headings.
+7. Never edit the original: duplicate to the right as `Option N`.
+8. No em dashes. Human-sounding copy.
 
 ---
 
@@ -39,13 +55,13 @@ Human presentation designers, C-suite executives, and pitch judges immediately s
 When prompting an AI agent, specify the desired archetype:
 
 ```text
-"Design this deck in [Professional | Medium | Funky] mode. Ensure zero AI tells."
+"Design this deck in [Professional | Mix | Funky] mode. Read references/taste-profile.md first. Ensure zero AI tells."
 ```
 
 | Mode | Target Audience & Tone | Primary Visual Identifiers | Key Fonts |
 |---|---|---|---|
 | **1. Professional (MBB / Corporate)** | C-suite, MBB strategy consulting (McKinsey/BCG/Bain), boards, formal enterprise case comps. | Standalone analytical read-aheads, complete-sentence Action Titles, Lead-In Callout boxes, MECE 2–4 column cards, hairline borders (`#E2E8F0`), Harvey Balls, explicit data sources (`#64748B`). Midnight Navy `#0A192F` and Crisp White `#FFFFFF`. | Inter, Plus Jakarta Sans, Merriweather, Georgia |
-| **2. Medium (Editorial)** | Investigative journalism, *The Ken* case competitions, tech product deep-dives, strategic narrative pitches. | Warm newspaper off-white `#FDFBF7`, crimson red `#E5252A` accents, charcoal `#1A1A1A` text, bordered workflow cards, dashed wireframe boxes, pill headers, quotation takeaways. | Space Grotesk, Inter Extra Bold, Plus Jakarta Sans, JetBrains Mono |
+| **2. Mix (Professional × Funky)** | One-slide applications, consulting / development-sector pitches, case competitions, narrative pitches that need proof *and* a point of view. | **A. Client-Brand Story** (default): client's real palette (e.g. maroon `#881946` + sand `#F5D59A`), 3 equal story panels, dotted boxes, hero stat, grouped bar chart, news logo cards, outline icons, one illustration, real quote. **B. Dark Data Story:** charcoal-teal gradient, ivory text, amber stats, blue headings. **C. Editorial (The Ken):** newspaper off-white `#FDFBF7`, crimson `#E5252A`, workflow cards, dashed principle boxes. | A: client typeface (Funnel Display/Sans). B: Manrope, Space Grotesk, IBM Plex Sans, Spline Sans Mono. C: Space Grotesk, Plus Jakarta Sans, JetBrains Mono |
 | **3. Funky (Poppy Brutalism)** | Youth festivals, creative agencies, cultural showcases, dynamic branding, high-energy startup pitches. | Atmospheric tinted canvases (`#F2FAF0`, `#FDF5EE`, etc.), hyper-saturated solid cards (Lime `#A1FF5F`, Cyan `#00F0FF`, Tangerine `#FFA048`), pure black text, background art splatters (45%–65% opacity), anti-whitespace density. | Space Grotesk Bold, Inter Extra Bold, Plus Jakarta Sans Bold, JetBrains Mono Bold |
 
 ---
@@ -55,19 +71,24 @@ When prompting an AI agent, specify the desired archetype:
 Refer to these exact benchmarks when designing or reviewing layouts:
 
 1. **Professional / MBB Strategy Consulting (160+ Public McKinsey Decks Analyzed):**
-   - **Knowledge Base:** [references/professional-mode.md](file:///C:/Users/Ayushya/presentation-deck-design-system/references/professional-mode.md)
+   - **Knowledge Base:** [references/professional-mode.md](references/professional-mode.md)
    - **Benchmark Corpus:** [Slideworks 160+ Real McKinsey Presentations Deconstructed](https://slideworks.io/resources/47-real-mckinsey-presentations) (including SAIL Digital Transformation 2025, NYC Waste Containerization 2023, MTA Financial Model 2020, Vancouver COVID Recovery SCR 2020).
    - **URL:** [Draft 1 | MBB Strategy & Governance](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=3-2)
    - **Characteristics:** Standalone analytical briefing books, Barbara Minto's Pyramid Principle (SCQA), complete-sentence Action Titles, Lead-In Callout containers, 20 Core Consulting Archetypes (EBITDA bridge, 2x2 matrix, MACC curve, value chains, Harvey balls), and strict source attribution.
 
-2. **Medium / Editorial (*The Ken* / HAQ Case Competition):**
+2. **Mix / Client-Brand Story (Consulting Application One-Slider, the canonical Mix build):**
+   - **Knowledge Base:** [references/mix-mode.md](references/mix-mode.md) and [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md)
+   - **URL:** [Figma: Options 6 to 9](https://www.figma.com/design/1p4O9Xtf2EhLWWKN5dXefx) (Option 9 is final; Options 6–7 show the Dark Data Story style)
+   - **Characteristics:** Problem-stating claim title, three equal panels (what I saw → the bigger picture → what I did and think), dotted outline boxes, hero stat, grouped bar chart with legend, stat tiles with comparisons and sources, news headline cards with real logos, white-circle outline icons, one story illustration, activist quote, link to a one-page note.
+
+3. **Mix / Editorial (*The Ken* / HAQ Case Competition):**
    - **Characteristics:** Warm newspaper canvas (`#FDFBF7`), signature crimson accents (`#E5252A`), brutalist collegiate display cover ("THE GREAT REWIRING"), clean agent workflow pipelines (8 decisions, step icons, supervisor handoff), dashed wireframe cards for principles, before/after comparison tables ("WITHOUT HAQ" vs "WITH HAQ"), bold closing quotes.
 
-3. **Medium / High-Energy Proposals:**
+4. **Mix / High-Energy Proposals:**
    - **URL:** [Draft 2 | BITS Pilani High-Energy](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=2-207)
    - **Characteristics:** Clean color-coded vertical tracks, prominent metric counters, structured multi-column proposals.
 
-4. **Funky / Poppy Brutalism (Main Deck):**
+5. **Funky / Poppy Brutalism (Main Deck):**
    - **URL:** [Draft 3 | Modern Black & Type](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=0-1)
    - **Characteristics:** Hyper-saturated solid card containers, pure black typography (`#000000`), bold lead-ins before colons, atmospheric splatters/swashes at canvas depth, zero dead white space.
 
@@ -121,7 +142,11 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
   5. *Footnote / Source:* 9–10px `#64748B` anchoring data sources.
 - **Consulting Slide Archetypes:** Executive Summary (SCR), 3-Pillar Strategy, 2x2 Matrix, Value Chain Margin Pools, EBITDA Bridge, MACC Decarbonization Curve, Implementation Roadmap (H1/H2/H3), Capability Scorecard.
 
-### Mode 2: Medium (Editorial / *The Ken* / Investigative Tech)
+### Mode 2: Mix (Professional × Funky)
+
+> Three styles. **A. Client-Brand Story** (default for applications and consulting one-sliders) and **B. Dark Data Story** are fully specified in [references/mix-mode.md](references/mix-mode.md), with a worked build in [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md). **Style C: Editorial (*The Ken*)** is summarised below.
+
+#### Style C: Editorial (*The Ken* / Investigative Tech)
 
 - **Canvas Background:** Warm Newspaper Off-White (`#FDFBF7` `{ r: 0.992, g: 0.984, b: 0.969 }` or `#F8F6F0`).
 - **Color Palette:**
@@ -160,7 +185,7 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 
 ## 5. Master Typography Matrix (Google Fonts Available in Figma)
 
-| Role | Professional (MBB / Corporate) | Medium / Editorial Mode | Funky / Poppy Brutalism |
+| Role | Professional (MBB / Corporate) | Mix (Style C: Editorial) | Funky / Poppy Brutalism |
 |---|---|---|---|
 | **Action Title / Main Headline** | `Inter Bold` / `Plus Jakarta Sans Bold` (20px–24px, 2-line assertion) | `Space Grotesk Bold` / `Archivo Bold` (36px–38px) | `Space Grotesk Bold` (38px, line height 44px) |
 | **Tracker / Category Kicker** | `Inter Semi Bold` (10px–11px, uppercase, `#64748B`) | `Space Grotesk Bold` / `JetBrains Mono` (11px) | `Space Grotesk Bold` (11px, letterSpacing 1.2px) |
@@ -192,3 +217,19 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 4. **Color Conversion:** Never use `0–255`. Divide RGB values by 255 (e.g. `{ r: 10/255, g: 25/255, b: 47/255 }`).
 5. **Output Serialization Guard:** Never return raw node dumps over 48 KB. Return clean structured summaries: `{ status: "success", slideId: slide.id, name: slide.name }`.
 6. **Visual Screenshot Check:** Always capture screenshots with `get_screenshot`, download via `curl.exe`, and inspect with `read_file` to confirm layout integrity and zero text clipping.
+7. **Owner Workflow:** Duplicate the frame and work on the copy (`Option N`, placed to the right). Never edit the original. Make room by compacting, not deleting. Recipes for dotted boxes, one-word emphasis, hyperlinks, outline icons and clean logo imports are in [references/figma-mcp-guide.md](references/figma-mcp-guide.md) §3–4.
+
+---
+
+## 7. Reference Index
+
+| File | Read when |
+|---|---|
+| [references/taste-profile.md](references/taste-profile.md) | **Always, first.** Owner's likes, dislikes, working preferences. |
+| [references/copy-and-data-integrity.md](references/copy-and-data-integrity.md) | Writing any slide or doc text, or using any number. |
+| [references/professional-mode.md](references/professional-mode.md) | Professional / MBB decks. |
+| [references/mix-mode.md](references/mix-mode.md) | Mix decks: Client-Brand Story, Dark Data Story, Editorial. |
+| [references/funky-poppy-mode.md](references/funky-poppy-mode.md) | Funky / Poppy Brutalism decks. |
+| [references/case-studies/dalberg-one-slide.md](references/case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
+| [references/typography-and-fonts.md](references/typography-and-fonts.md) | Choosing or pairing fonts. |
+| [references/figma-mcp-guide.md](references/figma-mcp-guide.md) | Building in Figma via `use_figma`. |

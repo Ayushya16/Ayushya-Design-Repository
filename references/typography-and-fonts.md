@@ -77,3 +77,26 @@ Based on modern youth festival pitch decks and high-impact visual presentations:
 - **NO Double Slashes (`//`):** Prefixing kickers with `//` looks cluttered and dated.
 - **NO Pill Bounding Boxes:** Kickers must hang as pure uppercase monospace text.
 - **Always Bold Before Colon:** Make every bullet point scannable by applying bold styling from character 0 to `indexOf(':')`.
+
+---
+
+## 5. Additional Proven Pairings (From Real Builds)
+
+### Mix A: Client-Brand Story (Dalberg build)
+- Title: `Funnel Display Bold` 38px · Subtitle: `Funnel Sans Regular` 17px
+- Panel headings: `Funnel Display SemiBold` 15–16px, Title Case
+- Body: `Funnel Sans Regular/Medium` 10.5–12px · Reflections: `Funnel Sans Italic` in accent
+- Stats: `Funnel Display Bold` in accent, 26–60px
+- Gotcha: Funnel lacks `↗` and some arrows. Check glyphs before using symbols.
+
+### Mix B: Dark Data Story (owner's own theme)
+- Title and closing quote: `Manrope` (Bold / ExtraBold)
+- Section and panel headings, markers (A–E, 01/02): `Space Grotesk Bold`
+- Body, tables, tags: `IBM Plex Sans` (Regular / Medium / SemiBold)
+- All stats: `Spline Sans Mono Bold`
+
+### Rules learned
+- Swap fonts when adapting an inspiration slide so it never reads as a replica.
+- Use the client's own typeface when it is on Google Fonts.
+- Emphasis = semibold + accent colour on one word (`setRangeFontName` + `setRangeFills`).
+- Title Case for headings is the owner's default.

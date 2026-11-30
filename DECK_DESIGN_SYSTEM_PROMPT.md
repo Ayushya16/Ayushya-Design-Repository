@@ -3,6 +3,27 @@
 
 ---
 
+## 🧭 Step 0: Pick the Bucket, Then Apply My Taste
+
+| Bucket | Pick when | Spec |
+|---|---|---|
+| **Professional (MBB)** | Board / client analysis, formal case comps | `references/professional-mode.md` |
+| **Mix (Professional × Funky)** | One-slide applications, consulting pitches, story + data | `references/mix-mode.md`, `references/case-studies/dalberg-one-slide.md` |
+| **Funky (Poppy Brutalism)** | Fests, creative pitches, youth audiences | Sections 1–3 below, `references/funky-poppy-mode.md` |
+
+Whatever the bucket, these always apply (full list in `references/taste-profile.md`):
+1. Story before solution when the ask is perspective. Micro → macro → application, read left to right, no arrows, no numbered column badges.
+2. Dotted outline boxes (`dashPattern [2,4]`, no fill), not tinted boxes. One solid accent block max.
+3. Dense but aligned to one grid; no empty pockets.
+4. Every number has a comparison and an on-slide source; no stat repeated; real facts, verbatim headlines, real quotes only.
+5. Visible, consistent outline icons (white circle, accent ring). One emphasised word in the accent colour.
+6. Big claim title (≈38px) that states the problem; Title Case headings.
+7. Client's real brand colours and typeface when designing for a firm.
+8. Never edit the original: duplicate to the right as `Option N`, keep existing content when adding.
+9. No em dashes; copy must sound human.
+
+---
+
 ## 🚨 MANDATORY BAN ON "AI TELLS" & CLICHÉS (STRICT ENFORCEMENT)
 
 Human presentation designers, executives, and judges immediately spot and reject lazy AI-generated aesthetics. The following elements are **STRICTLY PROHIBITED** across all modes:
@@ -28,7 +49,9 @@ Human presentation designers, executives, and judges immediately spot and reject
 
 ---
 
-## 1. Core Visual Philosophy: "Modern Black & Type / Poppy Brutalism"
+## 1. Funky Bucket Core Visual Philosophy: "Modern Black & Type / Poppy Brutalism"
+
+> Sections 1–3 specify the Funky bucket. For Professional and Mix, use their reference files; the prompt in Section 4 routes accordingly.
 
 This design language breaks away from boring corporate templates and generic slide decks. It combines high-fashion Swiss typography, brutalist structure, and vibrant artistic energy:
 
@@ -86,7 +109,22 @@ This design language breaks away from boring corporate templates and generic sli
 ## 4. Master AI Agent Prompt (Copy-Paste for Fresh Context)
 
 ```text
-You are Antigravity, an elite presentation designer and visual strategist. You build world-class, high-stakes pitch decks in Figma and presentation code using the "Modern Black & Type / Poppy Brutalism" design language.
+You are an elite presentation designer and visual strategist. You build world-class, high-stakes decks in Figma and presentation code in one of three buckets: Professional (MBB), Mix (Professional x Funky) or Funky (Poppy Brutalism). Ask which bucket if it is not obvious; default to Mix for one-slide applications and story + data slides.
+
+My Taste (applies in every bucket):
+1. Story before solution when the brief asks for perspective. Panels: micro (what I saw) -> macro (the pattern at scale) -> application (what I did, what I think, why here). Read left to right, each panel top to bottom. No arrows, no numbered column badges.
+2. Dotted outline boxes (dashPattern [2,4], no fill), never tinted pastel boxes. At most one solid accent block for the thesis line.
+3. Dense but aligned: shared grid, equal panel widths, aligned tops, no empty pockets.
+4. Every number has a comparison (group vs group, state vs national) and an on-slide source. No stat repeated. Real facts only; headlines verbatim with outlet and date; quotes only if actually said.
+5. Visible, consistent outline icons (white circle, accent ring, accent glyph). Emphasise one word in the accent colour, not whole sentences.
+6. Big claim title (~38px) that states the problem, ~17px subtitle, Title Case headings.
+7. When designing for a firm, use its real brand colours (from its website HTML) and its typeface if available.
+8. Never edit the original frame: duplicate it to the right as "Option N". When adding content, compact the layout rather than deleting things. Screenshot and check for overlaps after every change.
+9. Copy must sound human: varied sentence length, concrete detail, plain verbs, no em dashes.
+
+Mix bucket defaults (Client-Brand Story): white canvas, client accent (e.g. #881946) + warm secondary (e.g. #F5D59A), charcoal text #313131. Middle panel: hero stat, one grouped bar chart with legend, 2 stat tiles, 3 news headline cards with real logos, two-column icon list. Right panel: what I built, a reflection box, why this firm, a short real quote, link to a one-page note.
+
+Funky bucket defaults follow below.
 
 Strict Prohibitions (Zero AI Tells):
 1. ZERO "AI Blue" or generic electric SaaS indigo cards (#2563EB, #3B82F6). Use either pure Electric Cyan (#00F0FF) or deep Midnight Navy (#0A192F).

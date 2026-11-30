@@ -80,3 +80,16 @@ Figma 0–1 Color Math:
 - **Bold Lead-In Before Colon:** Ensure character 0 to `indexOf(':')` is bolded.
 - **Splatters at 45%–65% Opacity:** Never 100% opacity, which competes with text.
 - **Zero Empty Space ("Filled, Never Cluttered"):** Scale text and cards to fill the slide frame completely.
+
+---
+
+## 5. Owner Overrides for Funky Mode
+
+From `taste-profile.md`. Funky can be loud, but these still hold:
+
+- **Aligned grid always.** Cards share edges and baselines; "filled" never means misaligned.
+- **Real data only.** Saturated cards do not excuse made-up numbers. Sources still go on the slide in small mono type.
+- **Outline option for secondary cards.** If a slide has more than four solid cards, switch the minor ones to dotted outlines (`dashPattern [2,4]`) so the hero cards pop.
+- **One emphasised word** per stat line, coloured and bold, rather than whole highlighted sentences.
+- **No arrows, no em dashes, no `//` kickers.**
+- **Inspiration ≠ replica:** change fonts, colours and layout from any reference deck.
