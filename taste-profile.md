@@ -102,9 +102,10 @@
 |---|---|
 | Decks (Figma or code), one-slide applications | [`decks/SKILL.md`](decks/SKILL.md) |
 | Explainer and promo videos | [`decks/references/explainer-video.md`](decks/references/explainer-video.md) |
+| A4 reports and their pitch decks | [`reports/SKILL.md`](reports/SKILL.md) |
 | Websites and landing pages | [`website/SKILL.md`](website/SKILL.md) |
 
-Sections 1 to 4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply to all three.
+Sections 1 to 4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply to all of them.
 
 ## 9. Likes Added in December 2026
 
@@ -113,6 +114,8 @@ From the Optimaa v2 deck, a consulting club proposal, role-tailored resumes, the
 - **An explicit ask beats a default.** "Never pure black" is the default, but the Optimaa v2 deck is black because the owner asked for it.
 - **Figma canvas background is `#1E1E1E`**, never the default `#E5E5E5`.
 - **Text-heavy slides get turned into visuals**: lanes, ticks, short labels. "Too text-heavy… this is too bad."
+- **The opposite is banned too: no page or slide of only charts or graphs.** Every chart row sits beside a text block. "i dont prefer a full slide of just graphs or just charts, make sure this balance stays."
+- **The subject company's real logo sits next to my institution's logo** on the cover and every page of a report about that company.
 - **Before there's data, talk vision.** Product claims lose their numbers; only checked, sourced market figures stay.
 - **Background people and decoration stay quiet.** When asked to tone them down, reduce both opacity and area.
 - **Scope is explicit.** "We set it up" vs "we give you the roadmap" is spelled out on the slide.

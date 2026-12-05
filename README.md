@@ -1,6 +1,6 @@
 # Ayushya Design Repository
 > My personal design system for AI agents (Claude, Antigravity, Cursor, Gemini). It records **what I like**, learned from real projects and reviewer feedback, so any agent can build in my style without being told twice.
-> Two halves: **[`decks/`](decks/)** for presentation decks, one-slide applications and explainer videos, and **[`website/`](website/)** for websites and landing pages. One shared taste profile sits above both.
+> Three parts: **[`decks/`](decks/)** for presentation decks, one-slide applications and explainer videos, **[`reports/`](reports/)** for A4 reports and the decks that pitch them, and **[`website/`](website/)** for websites and landing pages. One shared taste profile sits above all three.
 
 ---
 
@@ -31,6 +31,15 @@ Ayushya-Design-Repository/
 │       ├── mix.mjs                   # Frames + voice + ducked music → MP4 (ffmpeg)
 │       └── music.mjs                 # Original background track, synthesised
 │
+├── reports/                          # A4 / Letter reports and their matching pitch decks
+│   ├── SKILL.md                      # Agent skill: reports, page rules, report-to-deck
+│   ├── references/
+│   │   ├── report-anatomy.md         # Equity report sections, CFA weights, exhibit conventions
+│   │   ├── report-styles.md          # 7 styles with full tokens: Professional, Swiss, Heritage, Neorealism, Maximalism, Wall Street, Dalal Street
+│   │   └── report-to-deck.md         # Carrying a report style into a 16:9 deck
+│   └── case-studies/
+│       └── dabur-equity-report.md    # 7 report options + 3 decks, Dabur India
+│
 └── website/                          # Websites and landing pages
     ├── SKILL.md                      # Agent skill: websites
     ├── references/
@@ -51,7 +60,7 @@ Ayushya-Design-Repository/
 
 1. **[taste-profile.md](taste-profile.md)**: my likes, dislikes and working preferences. Overrides everything else.
 2. **[copy-and-data-integrity.md](copy-and-data-integrity.md)**: how copy should sound and how numbers must be handled.
-3. Then **[decks/SKILL.md](decks/SKILL.md)** or **[website/SKILL.md](website/SKILL.md)**.
+3. Then **[decks/SKILL.md](decks/SKILL.md)**, **[reports/SKILL.md](reports/SKILL.md)** or **[website/SKILL.md](website/SKILL.md)**.
 
 ---
 
@@ -64,6 +73,20 @@ Ayushya-Design-Repository/
 | **Funky (Poppy Brutalism)** | Tinted canvases, hyper-saturated solid cards (Lime, Cyan, Tangerine, Coral, Lavender), pure black text, 45–65% opacity art splatters, bold lead-ins before colons. | Youth festivals, creative agencies, cultural showcases, high-energy startup pitches. | [Figma Draft 3](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=0-1) |
 
 **Explainer videos** sit with decks: an animated story with a logo-headed stick-figure presenter, a human-sounding voice, original ducked music and captions. Never a slideshow. See [decks/references/explainer-video.md](decks/references/explainer-video.md).
+
+## 📄 Reports: A4 Pages and Their Decks
+
+| Style | Size | Identity | Deck version |
+|---|---|---|---|
+| **Design Repo (Professional)** | A4 | Slate canvas, navy, dotted boxes, one green block | |
+| **Swiss Grid** | A4 | White, black rules, giant red section numbers | ✅ |
+| **Heritage Editorial** | A4 | Cream, brand green + turmeric, serif, arched cover photo | ✅ |
+| **Neorealism (Documentary)** | A4 | Full-bleed B&W photo, film strip, typewriter, red stamp | |
+| **Maximalism** | A4 | Colour band per page, shadowed cards, Anton, stickers | |
+| **Wall Street** | US Letter | Navy bar, gold rule, serif, rating tables on the cover | ✅ |
+| **Dalal Street Broker** | A4 | Indian broker format: red bar, grey title tabs, red band cover | |
+
+Every page pairs charts with text (never a page of only charts), carries an action title, numbered exhibits with sources, and both logos (institution + subject company). See [reports/SKILL.md](reports/SKILL.md) and the [Dabur case study](reports/case-studies/dabur-equity-report.md).
 
 ## 🌐 Websites: The House Style
 
@@ -93,7 +116,7 @@ Ayushya-Design-Repository/
 - Existing ideas are credited as precedents, never passed off as ours.
 - Client brand colours and typeface when designing for a firm.
 - Iterate as `Option N`; never overwrite the original. Once a final is picked, delete the losers.
-- Text-heavy slides become visuals. Before there is data, talk vision, not numbers.
+- Text-heavy slides become visuals, and no page or slide is only charts: every chart sits beside text. Before there is data, talk vision, not numbers.
 - Core content is all visible at once; cards look uniform; no "new" ribbons or countdowns.
 - No pointer gimmicks (scroll progress bars, click sparks). Admin tools stay calm and minimal.
 - Figma canvas background is `#1E1E1E`.
@@ -118,6 +141,7 @@ Copy or symlink `decks/` and `website/` into your skills directory (`~/.claude/s
 
 ### In Any AI Tool
 - **Deck:** give it `taste-profile.md` and `decks/SKILL.md` (or `decks/DECK_DESIGN_SYSTEM_PROMPT.md`), then: *"Design this using my design system in **[Professional | Mix | Funky]** mode. Follow my taste profile. Zero AI tells."*
+- **Report:** give it `taste-profile.md` and `reports/SKILL.md`, then: *"Lay out this report in **[style]** from my report styles, A4, with a matching deck."*
 - **Website:** give it `taste-profile.md`, `website/SKILL.md` and `website/snippets/`, then: *"Build this site in my house style. Run the mobile audit and a security review before you say it's done."*
 
 ---
@@ -130,6 +154,7 @@ Copy or symlink `decks/` and `website/` into your skills directory (`~/.claude/s
 - **Draft 3 (Funky / Poppy Brutalism):** [Figma File](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=0-1)
 - **Dalberg One-Slider (Mix A + B):** [Figma File](https://www.figma.com/design/1p4O9Xtf2EhLWWKN5dXefx)
 - **Optimaa Pitch Deck (Mix D):** [Figma File](https://www.figma.com/design/fjaJYRgj6kCZJ7NZCsLbsh)
+- **Dabur Equity Report (7 report styles + 3 decks):** [Figma File](https://www.figma.com/design/pKjsXoeiaaXUxvYwBvIThs)
 - **Optimaa Website:** [optimaa.vercel.app](https://optimaa.vercel.app) · [simulator](https://optimaa.vercel.app/simulator)
 - **Personal Portfolio:** [ayushya-personal-website.vercel.app](https://ayushya-personal-website.vercel.app)
 - **The Ken / HAQ Deck:** Editorial case competition presentation with multi-agent workflow architecture.

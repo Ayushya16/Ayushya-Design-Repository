@@ -13,6 +13,10 @@ A universal, project-agnostic design system and AI skill for creating high-impac
 
 Use [`../website/SKILL.md`](../website/SKILL.md). Same taste profile, different medium.
 
+## 📄 Building an A4 Report, or a Deck That Pitches One?
+
+Use [`../reports/SKILL.md`](../reports/SKILL.md): seven report styles with full tokens, and how three of them become 16:9 decks.
+
 ---
 
 ## 📌 READ FIRST: The Owner's Taste Profile
