@@ -56,3 +56,38 @@ Lesson: an existing feature that proves your idea (here, adaptive phone keyboard
 - Load Geist and Geist Mono styles before editing text.
 - Bugs seen and fixed: a cover title overlapping its subtitle, a clipped last line in a decision card, an empty gap under a one-line title, a curve vector and its arc markers misaligned. Screenshot every slide after each script and measure text bottoms against card bottoms.
 - Export each frame at 1440×810 PNG to the site's `public/slides/slideN.png` and update the viewer captions in the same change.
+
+---
+
+## 6. Optimaa v2: The General Black Deck (December 2026)
+
+The deck was rebuilt as a **general deck to send anywhere**, not a grant application. It stays private: not on GitHub, not on the website.
+
+| Round | Ask | What changed |
+|---|---|---|
+| Rebuild | "Make the pitch deck again, add something creative with the logo. Use my design repo for my preferences." | New deck in the Optimaa Figma folder, logo worked into the cover. |
+| General, not grant | "I want this to be my general deck where I can send it everywhere." | The grant slide became a **market analysis** slide. |
+| Founders | "Add the founders slide with photos from our LinkedIn." Then: drop the positions of responsibility, call it **"Who we are"** and add two lines on **"Why us"**. | Photo, name and email for each founder, a short "why us" line instead of a list of titles. |
+| Darker, more visual | "Add more imagery, a graph and graphics in the middle. Change the theme to black." | Black deck with more charts and pictures between the text slides. |
+| Space-tech hue | "The green hue on the cover is a nice touch. Add colourful things like that on the rest, a spacey, techy vibe. Still black overall." | The soft green glow from the cover repeats behind every slide. |
+| Plan slide | "Map out every step, product, market and tech (not legal), over however long it takes, maybe a year." Then: **"Too text-heavy. This is too bad."** | A visual one-year roadmap: lanes for product, market and tech, short labels, ticks, few numbers. |
+| Fewer numbers | "Use fewer numbers and be more vague, we don't have data to back them yet. Talk about the vision. Math-check the market numbers, I want those to stay." | Product claims became vision statements. Market figures kept, recalculated and cited. |
+| Final | "Remove the other options and V1. One final number check, cite sources, export to PDF." Then: "The users are too prominent: cut their opacity and the area they cover by 15%." | Losers deleted, sources added, PDF exported to the local folder only. |
+
+### v2 tokens
+
+| Token | Value |
+|---|---|
+| Background | `#000000` (the owner asked for black this time: an explicit ask beats the "never pure black" default) |
+| Accent | jade `#34d399` |
+| Heading text | off-white `#ECEAE2` |
+| Body / secondary | greys `#B4B2A9`, `#8F8D86` |
+| Atmosphere | a soft green "space" glow behind each slide, low opacity |
+
+### Lessons
+
+- **A slide full of text is a failed slide**, however correct the content. Turn plans into lanes, ticks and short labels.
+- **Pre-data startups talk vision, not metrics.** Only market-sizing numbers stay, and each one is recalculated and sourced.
+- **Background people and illustrations must not compete with the content.** When asked to tone them down, change opacity *and* area.
+- **The deck never goes on GitHub or the public site.** Export the PDF to the local folder.
+- **Figma canvas background is `#1E1E1E`**, never the default `#E5E5E5`.

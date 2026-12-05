@@ -105,3 +105,24 @@
 | Websites and landing pages | [`website/SKILL.md`](website/SKILL.md) |
 
 Sections 1 to 4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply to all three.
+
+## 9. Likes Added in December 2026
+
+From the Optimaa v2 deck, a consulting club proposal, role-tailored resumes, the Optimaa site and admin, and the portfolio.
+
+- **An explicit ask beats a default.** "Never pure black" is the default, but the Optimaa v2 deck is black because the owner asked for it.
+- **Figma canvas background is `#1E1E1E`**, never the default `#E5E5E5`.
+- **Text-heavy slides get turned into visuals**: lanes, ticks, short labels. "Too text-heavy… this is too bad."
+- **Before there's data, talk vision.** Product claims lose their numbers; only checked, sourced market figures stay.
+- **Background people and decoration stay quiet.** When asked to tone them down, reduce both opacity and area.
+- **Scope is explicit.** "We set it up" vs "we give you the roadmap" is spelled out on the slide.
+- **Names on the cover are enough personalisation**; pictures that don't fit get cut.
+- **Problems get crosses, not ticks.**
+- **Everything visible at once** for core content. Clever reveals (fanned hands, carousels) are for play, not for the main facts.
+- **Uniform cards.** No "new" ribbons, countdowns or "starting soon" lines. "Ew."
+- **Easter eggs reveal on natural behaviour** (an invisible glass reveal on hover), and **every hint must actually point at its answer**.
+- **No pointer gimmicks**: no scroll progress bars, no click sparks.
+- **Navigation keeps only the essentials**; the rest goes in a dropdown. A long homepage gets split into a short story plus an /explore page.
+- **Internal tools (admin) are minimal and calm**, with no animation, but they still need hierarchy and polish.
+- **Serious things stay serious**: the startup gets no joke treatment on the playful portfolio.
+- **Documents stay one page** with the same logo, equal-length bullets and the same bullet count per section. See [`decks/case-studies/resumes-and-cover-letters.md`](decks/case-studies/resumes-and-cover-letters.md).

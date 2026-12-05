@@ -74,3 +74,37 @@ All in [`../snippets/`](../snippets/): `tokens-and-motion.css`, `intro.html`, `m
 
 - **Pitch deck:** [`../../decks/case-studies/optimaa-pitch-deck.md`](../../decks/case-studies/optimaa-pitch-deck.md). Exported to the site's deck viewer at 1440×810.
 - **Explainer video:** [`../../decks/references/explainer-video.md`](../../decks/references/explainer-video.md). Same palette, font and logo animation as the site.
+
+---
+
+## 7. December 2026 Rounds
+
+### Asks, in order
+
+16. **The deck comes off the site** (it stays private); the **explainer video goes on it**, with a big play button in the centre.
+17. **Policy as its own page** linked from a button at the top, not a section at the bottom. Both founders' emails in the contact section.
+18. **"The site is too long."** Topics that don't need to be on the homepage move to **/explore**, opened from **floating interactive icons, one per topic**, each showing what it is. Kept on the homepage as before: older and disabled users, the life simulator, and the precedent section.
+19. **Infrastructure only, design untouched:** security, lead capture (Supabase, email alert, a Google Sheet copy for both founders), Google Analytics, Google indexing. The one visible addition is a green **"Register your interest"** button at the top right of every page (short label "Register" on narrow screens).
+20. **Blog:** three articles co-authored by both founders, real sourced stats, images, full SEO metadata, linked from the site and in the sitemap.
+21. **"Too many buttons at the top."** Essentials stay; the rest go into a dropdown.
+22. **Index every page** (Search Console, IndexNow for Bing and others) and check rankings per search engine.
+23. **Admin control center:** every outside service behind the site and the simulator, with live status (Active / Not set up / Failing), what it does today, and deep links to its dashboards. Shown only after sign-in.
+24. **"The admin page is bland. Keep it minimal, no scroll animation, but better and intuitive."** See below.
+25. **GSAP, Lenis and React Bits pass** to make the site "look better and cooler". Kept: section heading reveals, hero headline entrance, a footer line that lights up on scroll, card glow, a shiny "Idea stage" label. **Rejected and removed: a scroll progress bar and click sparks.**
+
+### Admin design that landed
+
+- **Sidebar** with icons, a badge for new enquiries, "Open site" and "Sign out" at the bottom; becomes a top bar on narrow screens, icons only below ~700px.
+- **Number cards** (Total, Today, This month) and a **pipeline card** with one box per status; clicking a box filters the table.
+- **Table:** a colour per status, name and email in one column, long text cut to two lines, whole row clickable, "Clear filters" when filtered.
+- **Details slide in from the right** (not a modal): Email / Call / Copy buttons, one-click status, notes as yellow cards, delete in a red box at the bottom, Esc to close.
+- **Editor:** sticky page switcher and search, a green left edge on edited lines, Restore only on changed lines, a dark bottom bar "N unpublished changes" with Discard / Publish, `/` focuses search.
+- **Charts on their own Insights page**, current tab kept in the URL hash.
+- No animations, no inline styles (the strict CSP still holds).
+
+### Lessons
+
+- **When a page gets long, split by intent**: the homepage tells the story, /explore holds the deep dives behind playful icons.
+- **Gimmicky cursor and scroll effects (progress bars, click sparks) read as cheap.** Motion should reveal content, not decorate the pointer.
+- **Infrastructure work must not move a pixel** of the existing design unless asked.
+- **Internal tools get calm design**: clear hierarchy, one accent, status colours, keyboard shortcuts, no motion.

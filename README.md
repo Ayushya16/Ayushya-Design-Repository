@@ -24,7 +24,9 @@ Ayushya-Design-Repository/
 │   │   └── explainer-video.md        # Animated explainers: presenter, voice, music, pipeline
 │   ├── case-studies/
 │   │   ├── dalberg-one-slide.md      # Mix A/B: consulting application one-slider
-│   │   └── optimaa-pitch-deck.md     # Mix D: dark startup pitch deck (Figma + site viewer)
+│   │   ├── optimaa-pitch-deck.md     # Mix D: dark startup pitch deck, plus the black v2 general deck
+│   │   ├── consulting-proposal-deck.md # Client proposal + MOU, final alignment check
+│   │   └── resumes-and-cover-letters.md # Role-tailored resumes with matching cover letters
 │   └── video/
 │       ├── mix.mjs                   # Frames + voice + ducked music → MP4 (ffmpeg)
 │       └── music.mjs                 # Original background track, synthesised
@@ -38,7 +40,8 @@ Ayushya-Design-Repository/
     │   ├── mobile-and-qa.md          # Mobile rules + headless Chrome audit
     │   └── ship-and-secure.md        # Vercel hosting, security headers, admin text editor
     ├── case-studies/
-    │   └── optimaa-website.md        # Every ask in order, page structure, bugs worth remembering
+    │   ├── optimaa-website.md        # Every ask in order, /explore split, blog, SEO, admin redesign
+    │   └── portfolio-website.md      # Trading cards × superheroes personal site
     └── snippets/                     # Code to copy: tokens CSS, intro, motion, bits, scroll, 3D scene, vercel.json, audit, admin API
 ```
 
@@ -71,7 +74,7 @@ Ayushya-Design-Repository/
 | **Components** | Borrowed from React Bits and Kokonut UI, rebuilt on my tokens with no glow: dot grid, rotating text, magnet buttons, marquee, slide to confirm, section rail, copy button. A contact card on every product site. The top-right button opens the thing you can try. | [components.md](website/references/components.md) |
 | **Mobile** | Works as well as desktop: no sideways scroll at 360–768px, 44px tap targets, menu outside the blurred header, no swipe-back on sideways drags. Checked with a headless Chrome audit and screenshots, not assumed. | [mobile-and-qa.md](website/references/mobile-and-qa.md) |
 | **Shipping** | Vercel, strict security headers on every route, a security review before sharing, old links redirected, a password-protected `/admin` to edit text live, a table of live links handed back. | [ship-and-secure.md](website/references/ship-and-secure.md) |
-| **Worked example** | [optimaa.vercel.app](https://optimaa.vercel.app) · [simulator](https://optimaa.vercel.app/simulator) | [optimaa-website.md](website/case-studies/optimaa-website.md) |
+| **Worked examples** | [optimaa.vercel.app](https://optimaa.vercel.app) · [simulator](https://optimaa.vercel.app/simulator) · [portfolio](https://ayushya-personal-website.vercel.app) | [optimaa-website.md](website/case-studies/optimaa-website.md) · [portfolio-website.md](website/case-studies/portfolio-website.md) |
 
 ---
 
@@ -90,6 +93,10 @@ Ayushya-Design-Repository/
 - Existing ideas are credited as precedents, never passed off as ours.
 - Client brand colours and typeface when designing for a firm.
 - Iterate as `Option N`; never overwrite the original. Once a final is picked, delete the losers.
+- Text-heavy slides become visuals. Before there is data, talk vision, not numbers.
+- Core content is all visible at once; cards look uniform; no "new" ribbons or countdowns.
+- No pointer gimmicks (scroll progress bars, click sparks). Admin tools stay calm and minimal.
+- Figma canvas background is `#1E1E1E`.
 
 ## 🚨 Mandatory Ban on "AI Tells"
 
@@ -124,5 +131,6 @@ Copy or symlink `decks/` and `website/` into your skills directory (`~/.claude/s
 - **Dalberg One-Slider (Mix A + B):** [Figma File](https://www.figma.com/design/1p4O9Xtf2EhLWWKN5dXefx)
 - **Optimaa Pitch Deck (Mix D):** [Figma File](https://www.figma.com/design/fjaJYRgj6kCZJ7NZCsLbsh)
 - **Optimaa Website:** [optimaa.vercel.app](https://optimaa.vercel.app) · [simulator](https://optimaa.vercel.app/simulator)
+- **Personal Portfolio:** [ayushya-personal-website.vercel.app](https://ayushya-personal-website.vercel.app)
 - **The Ken / HAQ Deck:** Editorial case competition presentation with multi-agent workflow architecture.
 - **Web sources this style builds on:** [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines) · [taste-skill](https://github.com/Leonxlnx/taste-skill) · [unslop](https://github.com/heydamir/unslop) · [React Bits](https://reactbits.dev/) · [Kokonut UI](https://kokonutui.com/)

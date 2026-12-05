@@ -238,6 +238,8 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 | [case-studies/optimaa-pitch-deck.md](case-studies/optimaa-pitch-deck.md) | A startup pitch deck, a dark deck, or a deck that also appears on a website. |
 | [references/funky-poppy-mode.md](references/funky-poppy-mode.md) | Funky / Poppy Brutalism decks. |
 | [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
+| [case-studies/consulting-proposal-deck.md](case-studies/consulting-proposal-deck.md) | A short client proposal (plus MOU) for a consulting club or firm, and the final alignment check. |
+| [case-studies/resumes-and-cover-letters.md](case-studies/resumes-and-cover-letters.md) | Resumes, cover letters or any one-page document in Figma. |
 | [references/typography-and-fonts.md](references/typography-and-fonts.md) | Choosing or pairing fonts. |
 | [references/figma-mcp-guide.md](references/figma-mcp-guide.md) | Building in Figma via `use_figma`. |
 | [references/explainer-video.md](references/explainer-video.md) | An animated explainer or promo video for a deck or product. |

@@ -20,7 +20,8 @@ Learned from building and redesigning the Optimaa site ([optimaa.vercel.app](htt
 | [`references/components.md`](references/components.md) | Picking interaction pieces from React Bits, Kokonut UI and similar libraries; contact card; particle logo. |
 | [`references/mobile-and-qa.md`](references/mobile-and-qa.md) | Before calling any site done. |
 | [`references/ship-and-secure.md`](references/ship-and-secure.md) | Deploying to Vercel, security headers, free domain, `/admin` editor. |
-| [`case-studies/optimaa-website.md`](case-studies/optimaa-website.md) | The worked example of all of the above, with every ask in order. |
+| [`case-studies/optimaa-website.md`](case-studies/optimaa-website.md) | The worked example of all of the above, with every ask in order, plus the /explore split, blog, SEO and admin redesign. |
+| [`case-studies/portfolio-website.md`](case-studies/portfolio-website.md) | A playful personal site: trading cards, superhero easter eggs, hidden reveals, still true to the resume. |
 | [`snippets/`](snippets/) | Code to copy (index below). |
 
 ## The Short Version
