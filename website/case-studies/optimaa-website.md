@@ -108,3 +108,34 @@ All in [`../snippets/`](../snippets/): `tokens-and-motion.css`, `intro.html`, `m
 - **Gimmicky cursor and scroll effects (progress bars, click sparks) read as cheap.** Motion should reveal content, not decorate the pointer.
 - **Infrastructure work must not move a pixel** of the existing design unless asked.
 - **Internal tools get calm design**: clear hierarchy, one accent, status colours, keyboard shortcuts, no motion.
+
+## 8. Simulator Redesign (December 2026)
+
+26. **"Use my design repo and improve the simulator."** The /simulator page was brought into the house style and made honest.
+
+### What changed
+
+- **Palette:** the feed / vapour / liquid pipes and chart lines were blue and orange (plus `#2563EB` on an instrument). Now feed is ink, vapour is grey, liquid is emerald, so the one accent still means "liquid / live / confirmed".
+- **Type:** Instrument Serif dropped (maths set in Geist), uppercase SVG labels and Title Case headings turned into sentence case, numbered "Pillar 1." / "1." prefixes removed.
+- **Logo:** the "O" text badge became the real mark (ring + orbiting green dot) with the wordmark, a breadcrumb to the page name, and the mark again in the copilot card and footer.
+- **Hero:** engine picker sits beside the headline, lined up with the controls column, so the flowsheet starts higher.
+- **Docs tabs:** sticky "On this page" outline on desktop, linkable tabs (`/simulator#guide`, `#explainer`, `#limitations`, `#roadmap`).
+
+### Fake numbers found and replaced
+
+| Was | Problem | Now |
+|---|---|---|
+| "Solve time 0.4 ms", "Residual < 10⁻¹⁰", "Balance error < 10⁻¹¹" | Typed in | Measured on every change in the browser |
+| "Overhead cut 32.8%" | Script wrote to a missing id, never updated | Live vapour share by mass |
+| Copilot "Optimise for a 50% cut" → 362.5 K | Gave an all-vapour drum | Bisection on the real solver, checks listed, preview ring on the slider, Apply to commit |
+| T-x-y and P-T charts | Hand-drawn curves, invented critical point | Drawn from the same model the solver uses |
+| Trace "Attached to HYSYS COM server", fixed timestamps | Not what runs in the browser | Real K-values, iterations, residuals |
+| Guide slider ranges | Did not match the sliders | Corrected |
+
+### Lessons
+
+- **A demo that claims to "check every value" must actually check.** Run the suggestion through the solver and show the checks; never hardcode the answer.
+- **Charts beside a live solver must come from that solver**, or the operating point visibly disagrees with the curves.
+- **Snap tolerance matters:** a 0.5 K slider step was too coarse for a 3 K two-phase band; 0.1 K lets the copilot hit its goal.
+- **Superscripts in Geist Mono fall back badly.** Use real `<sup>` elements for scientific notation.
+- **Small SVG diagrams on phones:** let the diagram keep a 640px width inside a sideways-scrolling frame, start scrolled to the main object, and say "Drag sideways".
