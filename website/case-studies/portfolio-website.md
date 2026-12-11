@@ -35,3 +35,10 @@
 - **Fun never touches the facts.** Every number on a card is on the resume; anything I wrote in the owner's voice (skill lines, subtitles) is flagged for checking.
 - **Keep a dated backup folder before each redesign** (the site is not in git), and give the person a local preview before deploying a big change.
 - **Deploy when done** (`vercel --prod`), then confirm the live page serves the new version; a hard refresh may be needed for cached files.
+
+## 4. December 2026 Additions
+
+- **The intro is the front door.** The plain link always opens on the capsule-ball intro, every visit, not once per session. A deep link (`#lab`, `#experience`) skips it and lands on that section. Set the class in the pre-paint script from the hash, so there is no flash.
+- **A pixel lab as an optional way in, not the default.** An original pixel-art room (own characters, never existing game IP even as a tribute) where every object opens one part of the site. The owner first wanted it as the landing page, then chose the normal site as default with one "Visit the Lab" button under the trainer card and a hinted `lab` command in the contact terminal. Single-section views show a "Back to the lab" button; the full site does not.
+- **Show work in one frame.** Teardowns live in one Pokédex-style device: previews on the left screen, a short brief of the insight on the right, prev/next buttons labelled with the neighbour's name, and an "Open in full" popup with a download, like the resume popup. Styles for the pages themselves: [one-slider-styles.md](../../decks/references/one-slider-styles.md).
+- **Names are the owner's call** (Professor Bruce Wayne; Robin, Nightwing and Red Hood as the three starters). Restyle the sprite to match a new name.

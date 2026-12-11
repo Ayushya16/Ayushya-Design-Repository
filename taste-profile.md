@@ -50,6 +50,8 @@
 - Repeated stats, paraphrased headlines, unattributed numbers.
 - Em dashes (`—`) anywhere, including quote attributions. Use colons, commas or a new line.
 - AI-sounding copy (see `copy-and-data-integrity.md`).
+- Company names typed as text where a logo belongs. Use the official, current logo file from the company's own site (teardown pages, Dec 2026).
+- Two-line titles on one-page breakdowns: they push every panel down and cause overflow. Keep the claim to one line.
 - Arrow glyphs the chosen font lacks (e.g. `↗` in Funnel renders as tofu). Check glyph support before using symbols.
 
 ---

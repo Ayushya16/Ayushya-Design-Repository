@@ -244,6 +244,9 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 | [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
 | [case-studies/consulting-proposal-deck.md](case-studies/consulting-proposal-deck.md) | A short client proposal (plus MOU) for a consulting club or firm, and the final alignment check. |
 | [case-studies/resumes-and-cover-letters.md](case-studies/resumes-and-cover-letters.md) | Resumes, cover letters or any one-page document in Figma. |
+| [references/one-slider-styles.md](references/one-slider-styles.md) | One-page company teardowns or VC thesis pages: 8 styles over one shared skeleton. |
+| [references/one-slider-recipes.md](references/one-slider-recipes.md) | Building those pages in Figma: helper code, signature moves, real-logo pipeline, export. |
+| [case-studies/product-teardowns.md](case-studies/product-teardowns.md) | Workflow and lessons from the eight teardown and thesis pages. |
 | [references/typography-and-fonts.md](references/typography-and-fonts.md) | Choosing or pairing fonts. |
 | [references/figma-mcp-guide.md](references/figma-mcp-guide.md) | Building in Figma via `use_figma`. |
 | [references/explainer-video.md](references/explainer-video.md) | An animated explainer or promo video for a deck or product. |

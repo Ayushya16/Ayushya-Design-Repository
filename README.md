@@ -21,12 +21,15 @@ Ayushya-Design-Repository/
 │   │   ├── funky-poppy-mode.md       # Poppy Brutalism + my overrides
 │   │   ├── typography-and-fonts.md   # Font matrix, proven pairings
 │   │   ├── figma-mcp-guide.md        # use_figma recipes
+│   │   ├── one-slider-styles.md      # 8 one-page breakdown styles: Maximalism, Dark Deck, Swiss, Case File, Bento, Spec Sheet, Blueprint, Topographic
+│   │   ├── one-slider-recipes.md     # use_figma helpers, signature moves, real-logo pipeline, web export
 │   │   └── explainer-video.md        # Animated explainers: presenter, voice, music, pipeline
 │   ├── case-studies/
 │   │   ├── dalberg-one-slide.md      # Mix A/B: consulting application one-slider
 │   │   ├── optimaa-pitch-deck.md     # Mix D: dark startup pitch deck, plus the black v2 general deck
 │   │   ├── consulting-proposal-deck.md # Client proposal + MOU, final alignment check
-│   │   └── resumes-and-cover-letters.md # Role-tailored resumes with matching cover letters
+│   │   ├── resumes-and-cover-letters.md # Role-tailored resumes with matching cover letters
+│   │   └── product-teardowns.md      # 6 company teardowns + 2 VC thesis pages: workflow and lessons
 │   └── video/
 │       ├── mix.mjs                   # Frames + voice + ducked music → MP4 (ffmpeg)
 │       └── music.mjs                 # Original background track, synthesised
@@ -73,6 +76,8 @@ Ayushya-Design-Repository/
 | **Funky (Poppy Brutalism)** | Tinted canvases, hyper-saturated solid cards (Lime, Cyan, Tangerine, Coral, Lavender), pure black text, 45–65% opacity art splatters, bold lead-ins before colons. | Youth festivals, creative agencies, cultural showcases, high-energy startup pitches. | [Figma Draft 3](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=0-1) |
 
 **Explainer videos** sit with decks: an animated story with a logo-headed stick-figure presenter, a human-sounding voice, original ducked music and captions. Never a slideshow. See [decks/references/explainer-video.md](decks/references/explainer-video.md).
+
+**One-page breakdowns** (company teardowns, VC thesis pages) use one shared skeleton under eight skins: **Maximalism** (Zepto), **Dark Product Deck** (CRED), **Swiss Grid on Newsprint** (Rapido), **Neorealism Case File** (BluSmart), **Bento Grid** (Sarvam AI), **Packaging Spec Sheet** (boAt), **Blueprint** (Elevation Capital), **Topographic Field Map** (Peak XV). Let the subject's name suggest the metaphor, always import the real current logo, and never repeat a style in a set. See [decks/references/one-slider-styles.md](decks/references/one-slider-styles.md).
 
 ## 📄 Reports: A4 Pages and Their Decks
 
