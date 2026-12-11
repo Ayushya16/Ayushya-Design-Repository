@@ -103,3 +103,19 @@ Asked for as "a levitating playable logo on the top right, a big one, to cover t
 - No delays longer than the intro; content must be readable by ~3s after load.
 - Never animate layout properties in loops (`width`, `top`); use `transform` and `opacity`. The one exception is the intro's single `max-width` unroll.
 - No glow: no additive blending in WebGL, no coloured box-shadows.
+
+## Micro-interactions (shared layer)
+
+Drop-in files: [`snippets/micro.css`](../snippets/micro.css) and [`snippets/micro.js`](../snippets/micro.js). Load both on every page of a site: React app, static blog, tools and admin. They come from the Optimaa site, December 2026.
+
+Rules that held up:
+- **Answer every press.** A pressable element sinks a fixed ~3px, whatever its size, using `scale = 1 - min(.04, 6/size)`. Press in about 80 ms and spring back in about 280 ms with overshoot. Keyboard Enter and Space get the same press.
+- **Keep it small.** Hover motion stays within 2–4px. Use the individual `scale` and `translate` properties so they never fight existing `transform` animations.
+- **Hover, active and focus on everything interactive.** Focus rings animate `outline-offset` in rather than blinking on.
+- **Point where it goes.** Arrow icons lean 2–3px in their direction on hover. Mark icons with an attribute (`data-dir`), never a class, because React may rewrite `className`. Wrap text arrows (→) only on static pages, never inside React's root.
+- **Errors move, success speaks.** An invalid field shakes once, for 360 ms. Copy actions show a short "Copied" bubble at the element.
+- **Articles:** add a 2px reading-progress line and a "#" copy-link button on each heading with an `id`.
+- **Touch haptics:** `navigator.vibrate(6)` on button clicks only (not links), Android only.
+- **CSP:** ship the layer as files, not injected `<style>`, so it also runs under a strict `style-src 'self'` such as on admin pages.
+- Calm all of it under `prefers-reduced-motion`.
+- Add the layer to any page generator's template too, not just the built pages.

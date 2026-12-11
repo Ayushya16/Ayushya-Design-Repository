@@ -1,0 +1,60 @@
+/* Optimaa micro-interactions, shared by every page (main site, blog, simulator, admin).
+   Small, fast, and only on things you can act on. Press feedback is near-instant, release
+   springs back; motion stays within a few pixels; everything calms down under reduced motion.
+   The behaviour lives in /micro.js, which adds the classes used here. */
+
+/* 1. Press: the element sinks a fixed ~3px whatever its size (micro.js sets --mi-s), then springs back */
+.mi-pressable { transition: scale .28s cubic-bezier(.34, 1.56, .64, 1); }
+.mi-pressable.mi-down { scale: var(--mi-s, .97); transition-duration: .08s; transition-timing-function: ease-out; }
+
+/* 2. Focus ring settles into place instead of blinking on */
+:focus-visible { animation: mi-focus .22s cubic-bezier(.22, 1, .36, 1); }
+@keyframes mi-focus { from { outline-offset: 7px; outline-color: transparent; } }
+
+/* 3. Arrows lean the way they point when their link or button is hovered or focused */
+.mi-arrow, svg[data-dir] { transition: translate .22s cubic-bezier(.22, 1, .36, 1); }
+:is(a, button):is(:hover, :focus-visible) [data-dir="r"] { translate: 3px 0; }
+:is(a, button):is(:hover, :focus-visible) [data-dir="ur"] { translate: 2px -2px; }
+:is(a, button):is(:hover, :focus-visible) [data-dir="d"] { translate: 0 2px; }
+:is(a, button):is(:hover, :focus-visible) [data-dir="l"] { translate: -3px 0; }
+
+/* 4. Text links: the underline thickens and tucks in on hover */
+.prose a, .mi-link { text-decoration-thickness: 1px; text-underline-offset: 3px;
+  transition: text-decoration-thickness .18s ease, text-underline-offset .18s ease, color .18s ease; }
+.prose a:hover, .mi-link:hover { text-decoration-thickness: 2px; text-underline-offset: 2px; }
+
+/* 5. A field that fails validation shakes once and shows the problem */
+.mi-shake { animation: mi-shake .36s cubic-bezier(.36, .07, .19, .97); }
+@keyframes mi-shake { 20% { translate: -4px 0; } 40% { translate: 4px 0; } 60% { translate: -2px 0; } 80% { translate: 2px 0; } }
+
+/* 6. Checkboxes, radios and switches pop when they change */
+.mi-pop { animation: mi-pop .26s cubic-bezier(.34, 1.56, .64, 1); }
+@keyframes mi-pop { 40% { scale: .86; } }
+
+/* 7. Reading progress on articles */
+.mi-progress { position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 9990; pointer-events: none;
+  background: #34d399; transform-origin: 0 50%; transform: scaleX(var(--mi-p, 0)); }
+
+/* 8. Copy a section link from an article heading */
+.mi-anchor { margin-left: .35em; padding: 0 .2em; border: 0; border-radius: 6px; background: none; color: #a3a3a3; font: inherit;
+  font-size: .7em; vertical-align: .12em; cursor: pointer; opacity: 0; transition: opacity .18s ease, color .18s ease; }
+:is(h2, h3):hover .mi-anchor, .mi-anchor:focus-visible { opacity: 1; }
+.mi-anchor:hover { color: #059669; }
+@media (hover: none) { .mi-anchor { opacity: .55; } }
+
+/* 9. A small confirmation bubble ("Copied", "Sent") anchored to whatever was pressed */
+.mi-tip { position: fixed; z-index: 9995; pointer-events: none; padding: 5px 10px; border-radius: 999px;
+  background: #0a0a0a; color: #fff; font: 500 12px/1.2 Geist, ui-sans-serif, system-ui, sans-serif; letter-spacing: -.005em;
+  box-shadow: 0 6px 20px -6px rgb(0 0 0 / .35), inset 0 0 0 1px rgb(255 255 255 / .1);
+  translate: -50% 0; animation: mi-tip 1.3s cubic-bezier(.22, 1, .36, 1) forwards; }
+@keyframes mi-tip { 0% { opacity: 0; transform: translateY(4px) scale(.9); } 14%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-4px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mi-pressable, .mi-pressable.mi-down { scale: none; transition: none; }
+  :focus-visible, .mi-shake, .mi-pop { animation: none; }
+  .mi-arrow, svg[data-dir] { transition: none; }
+  :is(a, button):is(:hover, :focus-visible) [data-dir] { translate: none; }
+  .mi-progress { transition: none; }
+  .mi-tip { animation-duration: 1.3s; animation-name: mi-tip-fade; }
+  @keyframes mi-tip-fade { 0%, 100% { opacity: 0; } 10%, 85% { opacity: 1; } }
+}
