@@ -1,16 +1,16 @@
 # Websites: What I Like
-> The website half of my design system. Learned from building and redesigning the Optimaa site (`optimaa.vercel.app`) and the flash separator simulator, with Vercel's Web Interface Guidelines, [taste-skill](https://github.com/Leonxlnx/taste-skill) and [unslop](https://github.com/heydamir/unslop) as the base.
+> The website half of my design system. Learned from building and redesigning websites, with Vercel's Web Interface Guidelines, [taste-skill](https://github.com/Leonxlnx/taste-skill) and [unslop](https://github.com/heydamir/unslop) as the base.
 > Read [`../../taste-profile.md`](../../taste-profile.md) and [`../../copy-and-data-integrity.md`](../../copy-and-data-integrity.md) first. Everything there (no fake numbers, no em dashes, human copy) applies to websites too.
 
 ---
 
 ## 1. The Rules That Matter Most
 
-1. **One accent, used for meaning.** Neutral page (near-white `#FAFAFA` or near-black `#0A0A0A`), ink text, one accent colour for "live / confirmed / the thing that matters". Optimaa: emerald `#10B981` (ink version `#047857` for text on white).
+1. **One accent, used for meaning.** Neutral page (near-white `#FAFAFA` or near-black `#0A0A0A`), ink text, one accent colour for "live / confirmed / the thing that matters". For example emerald `#10B981` (ink version `#047857` for text on white).
 2. **No AI-slop palette.** No AI blue (`#2563EB`, `#3B82F6`), no purple gradients, no blue-and-orange pairing, no amber glows. If dark, make it dark grey or moss, never pure black for large surfaces in decks.
 3. **No coloured glows, no glassmorphism.** Soft layered neutral shadows only. A blurred header bar is fine (it is functional), glowing blobs are not.
 4. **Left-aligned hero.** Big headline, short lead, two buttons, and a real product mock-up beside it (a live-looking app window that does something), not an abstract illustration.
-5. **Sentence case everywhere.** No uppercase tracked eyebrow labels, no italic serif emphasis words. For emphasis inside a heading, drop the second half to 50% opacity: `Learns your routine. <span class="opacity-50">Sets up the next step.</span>`
+5. **Sentence case everywhere.** No uppercase tracked eyebrow labels, no italic serif emphasis words. For emphasis inside a heading, drop the second half to 50% opacity: `First half. <span class="opacity-50">Second half.</span>`
 6. **Interactive things must look interactive.** If a chart is clickable, it auto-cycles through its states with a pulsing halo on the active point, plus a small Pause/Play control. The cycle stops for good the moment the visitor picks a state. See [`motion.md`](motion.md).
 7. **Brand moment on load.** A short intro (under 2.8s) with the animated logo, then the page enters. The logo is prominent in the hero, not only in the navbar.
 8. **Motion is calm and purposeful.** One easing curve (`cubic-bezier(0.16, 1, 0.3, 1)`), reveals that play once, everything off under `prefers-reduced-motion`. A flagship page can add the showpiece layer (smooth scroll, a pinned scene, a 3D moment, a playable logo): see [`motion.md`](motion.md) §7–8.
@@ -21,7 +21,7 @@
 
 ## 2. Tokens
 
-Copy [`../snippets/tokens-and-motion.css`](../snippets/tokens-and-motion.css) (Tailwind v4 `@theme`).
+Set these in Tailwind v4 `@theme`.
 
 | Token | Value | Use |
 |---|---|---|
@@ -63,19 +63,19 @@ Load from Google Fonts with `display=swap` and `preconnect`. Font features `'ss0
 
 | Component | What it does | Where |
 |---|---|---|
-| `Logo` | Mark + wordmark; the dot orbits once on hover | `ambient-web/src/components/ui.tsx` |
-| `AnimatedMark` + `AnimatedWord` | Hero logo: tile lands, ring draws, dot orbits and pings, letters rise; hover replays | [`snippets/motion.tsx`](../snippets/motion.tsx) |
+| `Logo` | Mark + wordmark; moves once on hover | `ui.tsx` |
+| `AnimatedMark` + `AnimatedWord` | Hero logo: the mark draws in and letters rise; hover replays | `snippets/motion.tsx` |
 | `Segmented` | WAI-ARIA tabs with arrow / Home / End keys | `ui.tsx` |
 | `CountUp` | KPI counts up on scroll; final value without JS | `motion.tsx` |
 | `useScrollReveal` | `data-reveal`, `data-reveal-group` (staggered), `data-draw` (lines scale in) | `motion.tsx` |
 | `useAutoCycle` + `AutoToggle` | Chart cycles its states until touched; Pause/Play | `motion.tsx` |
 | Deck viewer modal | 1440×810 slide PNGs exported from Figma, arrows, thumbnails, swipe on phones, takeaway caption | `DeckViewerModal.tsx` |
-| Live product window | Fake app (DWSIM) where Optimaa fills values one by one, solver turns "Converged", Confirm / Replay | `Hero.tsx` |
-| `DotGrid`, `RotatingText`, `Magnet`, `Marquee` | Hero texture, cycling use-case line, buttons that lean to the cursor, routines strip | [`snippets/bits.tsx`](../snippets/bits.tsx), from React Bits. See [`components.md`](components.md) |
+| Live product window | A working mock-up of the product with Confirm / Replay | `Hero.tsx` |
+| `DotGrid`, `RotatingText`, `Magnet`, `Marquee` | Hero texture, cycling use-case line, buttons that lean to the cursor, moving strip | `snippets/bits.tsx`, from React Bits. See [`components.md`](components.md) |
 | `SlideToConfirm`, `ScrollIndex`, `CopyButton` | Confirm by sliding, section rail, copy with tick | `bits.tsx`, from Kokonut UI |
 | `ParticleLogo` | Big floating logo made of particles; scatters under the cursor, bursts on click | `bits.tsx` |
-| `useSmoothScroll`, `useHeroScroll` | Lenis + GSAP ScrollTrigger page layer | [`snippets/scroll.tsx`](../snippets/scroll.tsx) |
-| `PatternScene` | Pinned Three.js interlude, noise → rows → logo | [`snippets/PatternScene.tsx`](../snippets/PatternScene.tsx) |
+| `useSmoothScroll`, `useHeroScroll` | Lenis + GSAP ScrollTrigger page layer | `snippets/scroll.tsx` |
+| `PatternScene` | Pinned Three.js interlude, noise → rows → logo | `snippets/PatternScene.tsx` |
 | Contact card | Email, Write an email, Copy address, three reasons to write | `ContactSection.tsx`. See [`components.md`](components.md) §3 |
 
 ## 6. Accessibility Floor (Vercel Web Interface Guidelines)

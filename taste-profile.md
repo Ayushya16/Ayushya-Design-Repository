@@ -73,28 +73,28 @@
 |---|---|---|
 | Board / MBB-style analysis, case comp with a client problem | **Professional** | Action titles, MECE, sources. Still apply rules 3–9. |
 | One-slide application, personal story + data, consulting firm with its own brand | **Mix** | Professional rigour + personal story, illustration, icons, dotted boxes. Canonical: `decks/case-studies/dalberg-one-slide.md`. |
-| Own startup pitch deck, especially one also shown on the website | **Mix · Style D** | Dark but not black, one jade accent, logo prominent. Canonical: `decks/case-studies/optimaa-pitch-deck.md`. |
+| Startup pitch deck, especially one also shown on the website | **Mix · Style D** | Dark but not black, one jade accent, logo prominent. See `decks/references/mix-mode.md`, Style D. |
 | Fest, creative pitch, youth audience | **Funky** | Saturated cards and energy. Still no em dashes, no fake data, aligned grid. |
 
 ---
 
-## 6. Likes Added From the Optimaa Deck and Site
+## 6. Likes Added From Deck and Site Work
 
 - **Dark means dark grey or moss, not black.** And never the AI-slop pairs: blue + orange, purple gradients, amber glows.
 - **The logo is prominent.** Big on the cover and the hero, present on every slide, animated on the website.
-- **Old versions go once a final is picked.** Iterate as `Option N` / `vN`, then delete the losers and rename the winner cleanly (`Optimaa · 01`…).
+- **Old versions go once a final is picked.** Iterate as `Option N` / `vN`, then delete the losers and rename the winner cleanly (`Name · 01`…).
 - **Keyword highlights that tell the story when skimmed.**
 - **The deck lives on the website too**, exported at 1440×810, and the two never drift.
 - **Things that can be clicked must look clickable**: constant gentle motion until touched.
 - **Mobile must work as well as desktop**, verified, not assumed.
 
-## 7. Likes Added From the Later Optimaa Rounds
+## 7. Likes Added From Later Rounds
 
 - **Fill empty space with something you can play with**, not decoration: the big particle logo that scatters under the cursor.
 - **Scroll should tell the story.** Smooth scrolling and a pinned scene that turns noise into the logo were asked for by name (Lenis, GSAP ScrollTrigger, Three.js).
 - **Mix component libraries, then make it one look.** React Bits + Kokonut UI pieces, rebuilt on my tokens. "A combination of everything", but it must look good in the end.
-- **The main call to action is the thing you can try** (the live simulator), not the thing you can read (the deck).
-- **Give credit where it's due.** Something that already exists (phone keyboards adapting to you) is a precedent, labelled "not our idea" on the site, the deck and the video alike.
+- **The main call to action is the thing you can try** (a live demo), not the thing you can read (the deck).
+- **Give credit where it's due.** Something that already exists is a precedent, labelled as someone else's idea on the site, the deck and the video alike.
 - **Videos are animated stories with a presenter, a human-sounding voice and music**, not slides with a fade. See [`decks/references/explainer-video.md`](decks/references/explainer-video.md).
 - **Hand back a table of every live link** to check after a round of changes.
 
@@ -111,9 +111,9 @@ Sections 1 to 4 of this file (real data, human copy, no em dashes, verify visual
 
 ## 9. Likes Added in December 2026
 
-From the Optimaa v2 deck, a consulting club proposal, role-tailored resumes, the Optimaa site and admin, and the portfolio.
+From decks, a consulting club proposal, role-tailored resumes and the portfolio.
 
-- **An explicit ask beats a default.** "Never pure black" is the default, but the Optimaa v2 deck is black because the owner asked for it.
+- **An explicit ask beats a default.** "Never pure black" is the default, but a deck can be black when the owner asks for it.
 - **Figma canvas background is `#1E1E1E`**, never the default `#E5E5E5`.
 - **Text-heavy slides get turned into visuals**: lanes, ticks, short labels. "Too text-heavy… this is too bad."
 - **The opposite is banned too: no page or slide of only charts or graphs.** Every chart row sits beside a text block. "i dont prefer a full slide of just graphs or just charts, make sure this balance stays."
@@ -129,5 +129,5 @@ From the Optimaa v2 deck, a consulting club proposal, role-tailored resumes, the
 - **No pointer gimmicks**: no scroll progress bars, no click sparks.
 - **Navigation keeps only the essentials**; the rest goes in a dropdown. A long homepage gets split into a short story plus an /explore page.
 - **Internal tools (admin) are minimal and calm**, with no animation, but they still need hierarchy and polish.
-- **Serious things stay serious**: the startup gets no joke treatment on the playful portfolio.
+- **Serious things stay serious**: serious work gets no joke treatment on the playful portfolio.
 - **Documents stay one page** with the same logo, equal-length bullets and the same bullet count per section. See [`decks/case-studies/resumes-and-cover-letters.md`](decks/case-studies/resumes-and-cover-letters.md).

@@ -26,7 +26,6 @@ Ayushya-Design-Repository/
 │   │   └── explainer-video.md        # Animated explainers: presenter, voice, music, pipeline
 │   ├── case-studies/
 │   │   ├── dalberg-one-slide.md      # Mix A/B: consulting application one-slider
-│   │   ├── optimaa-pitch-deck.md     # Mix D: dark startup pitch deck, plus the black v2 general deck
 │   │   ├── consulting-proposal-deck.md # Client proposal + MOU, final alignment check
 │   │   ├── resumes-and-cover-letters.md # Role-tailored resumes with matching cover letters
 │   │   └── product-teardowns.md      # 6 company teardowns + 2 VC thesis pages: workflow and lessons
@@ -52,9 +51,8 @@ Ayushya-Design-Repository/
     │   ├── mobile-and-qa.md          # Mobile rules + headless Chrome audit
     │   └── ship-and-secure.md        # Vercel hosting, security headers, admin text editor
     ├── case-studies/
-    │   ├── optimaa-website.md        # Every ask in order, /explore split, blog, SEO, admin redesign
     │   └── portfolio-website.md      # Trading cards × superheroes personal site
-    └── snippets/                     # Code to copy: tokens CSS, intro, motion, bits, scroll, 3D scene, vercel.json, audit, admin API
+    └── snippets/                     # Code to copy: headless Chrome mobile audit
 ```
 
 ---
@@ -72,7 +70,7 @@ Ayushya-Design-Repository/
 | Bucket | Visual Identity & Tone | Use For | Canonical References |
 |---|---|---|---|
 | **Professional (MBB / Corporate)** | Standalone analytical read-aheads, complete-sentence Action Titles, Lead-In Callouts, 2–4 column MECE cards, hairline dividers, Harvey balls, explicit sources. Light slate canvas and midnight navy, or the client's own brand colours. | C-suite reviews, MBB strategy decks, investment pitches, formal case competitions. | [160+ Public McKinsey Decks](https://slideworks.io/resources/47-real-mckinsey-presentations) · [Figma Draft 1](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=3-2) |
-| **Mix (Professional × Funky)** | Consulting-grade evidence with personality. **A. Client-Brand Story:** client palette, three story panels, dotted boxes, hero stat, grouped bar chart, news logo cards, outline icons, real quote. **B. Dark Data Story:** charcoal-teal gradient, ivory text, amber stats. **C. Editorial (The Ken):** newspaper off-white, crimson accents. **D. Dark Product Deck:** moss-graphite (not black), off-white text, one jade accent, logo on every slide. | One-slide applications, consulting pitches, case competitions, my own startup pitch decks. | [Dalberg one-slider](decks/case-studies/dalberg-one-slide.md) · [Optimaa pitch deck](decks/case-studies/optimaa-pitch-deck.md) · HAQ deck · [Figma Draft 2](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=2-207) |
+| **Mix (Professional × Funky)** | Consulting-grade evidence with personality. **A. Client-Brand Story:** client palette, three story panels, dotted boxes, hero stat, grouped bar chart, news logo cards, outline icons, real quote. **B. Dark Data Story:** charcoal-teal gradient, ivory text, amber stats. **C. Editorial (The Ken):** newspaper off-white, crimson accents. **D. Dark Product Deck:** moss-graphite (not black), off-white text, one jade accent, logo on every slide. | One-slide applications, consulting pitches, case competitions, startup pitch decks. | [Dalberg one-slider](decks/case-studies/dalberg-one-slide.md) · HAQ deck · [Figma Draft 2](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=2-207) |
 | **Funky (Poppy Brutalism)** | Tinted canvases, hyper-saturated solid cards (Lime, Cyan, Tangerine, Coral, Lavender), pure black text, 45–65% opacity art splatters, bold lead-ins before colons. | Youth festivals, creative agencies, cultural showcases, high-energy startup pitches. | [Figma Draft 3](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=0-1) |
 
 **Explainer videos** sit with decks: an animated story with a logo-headed stick-figure presenter, a human-sounding voice, original ducked music and captions. Never a slideshow. See [decks/references/explainer-video.md](decks/references/explainer-video.md).
@@ -97,12 +95,12 @@ Every page pairs charts with text (never a page of only charts), carries an acti
 
 | Area | What I like | Spec |
 |---|---|---|
-| **Look** | Neutral page, ink text, **one** accent used for meaning (Optimaa: emerald). Left-aligned hero with a real, working product window. Sentence case, Geist + Geist Mono, soft neutral shadows. No glows, no italic serif accents, no uppercase labels, no AI blue / purple / blue-and-orange. | [web-design.md](website/references/web-design.md) |
+| **Look** | Neutral page, ink text, **one** accent used for meaning. Left-aligned hero with a real, working product window. Sentence case, Geist + Geist Mono, soft neutral shadows. No glows, no italic serif accents, no uppercase labels, no AI blue / purple / blue-and-orange. | [web-design.md](website/references/web-design.md) |
 | **Motion** | Brand intro on every link (white page, logo animates, the mark slides right, the site loads in). Animated hero logo. Reveals that play once. Clickable charts auto-cycle until touched. On a flagship page: Lenis smooth scroll, GSAP ScrollTrigger scenes, a pinned Three.js moment, a big playable particle logo. All off under reduced motion. | [motion.md](website/references/motion.md) |
 | **Components** | Borrowed from React Bits and Kokonut UI, rebuilt on my tokens with no glow: dot grid, rotating text, magnet buttons, marquee, slide to confirm, section rail, copy button. A contact card on every product site. The top-right button opens the thing you can try. | [components.md](website/references/components.md) |
 | **Mobile** | Works as well as desktop: no sideways scroll at 360–768px, 44px tap targets, menu outside the blurred header, no swipe-back on sideways drags. Checked with a headless Chrome audit and screenshots, not assumed. | [mobile-and-qa.md](website/references/mobile-and-qa.md) |
 | **Shipping** | Vercel, strict security headers on every route, a security review before sharing, old links redirected, a password-protected `/admin` to edit text live, a table of live links handed back. | [ship-and-secure.md](website/references/ship-and-secure.md) |
-| **Worked examples** | [optimaa.vercel.app](https://optimaa.vercel.app) · [simulator](https://optimaa.vercel.app/simulator) · [portfolio](https://ayushya-personal-website.vercel.app) | [optimaa-website.md](website/case-studies/optimaa-website.md) · [portfolio-website.md](website/case-studies/portfolio-website.md) |
+| **Worked examples** | [portfolio](https://ayushya-personal-website.vercel.app) | [portfolio-website.md](website/case-studies/portfolio-website.md) |
 
 ---
 
@@ -158,9 +156,7 @@ Copy or symlink `decks/` and `website/` into your skills directory (`~/.claude/s
 - **Draft 2 (Mix / High-Energy Proposals):** [Figma File](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=2-207)
 - **Draft 3 (Funky / Poppy Brutalism):** [Figma File](https://figma.com/design/u8OBskjwy3EWUDawNM68Ja/Untitled?node-id=0-1)
 - **Dalberg One-Slider (Mix A + B):** [Figma File](https://www.figma.com/design/1p4O9Xtf2EhLWWKN5dXefx)
-- **Optimaa Pitch Deck (Mix D):** [Figma File](https://www.figma.com/design/fjaJYRgj6kCZJ7NZCsLbsh)
 - **Dabur Equity Report (7 report styles + 3 decks):** [Figma File](https://www.figma.com/design/pKjsXoeiaaXUxvYwBvIThs)
-- **Optimaa Website:** [optimaa.vercel.app](https://optimaa.vercel.app) · [simulator](https://optimaa.vercel.app/simulator)
 - **Personal Portfolio:** [ayushya-personal-website.vercel.app](https://ayushya-personal-website.vercel.app)
 - **The Ken / HAQ Deck:** Editorial case competition presentation with multi-agent workflow architecture.
 - **Web sources this style builds on:** [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines) · [taste-skill](https://github.com/Leonxlnx/taste-skill) · [unslop](https://github.com/heydamir/unslop) · [React Bits](https://reactbits.dev/) · [Kokonut UI](https://kokonutui.com/)

@@ -25,6 +25,6 @@ const filter = [
 ].join(';');
 args.push('-filter_complex', filter, '-map', '0:v', '-map', '[aout]', '-t', String(sched.duration),
   '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart',
-  path.join(here, 'optimaa-explainer.mp4'));
+  path.join(here, 'explainer.mp4'));
 execFileSync('ffmpeg', args, { stdio: 'inherit' });
 console.log('done');

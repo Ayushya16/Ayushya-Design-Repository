@@ -143,11 +143,11 @@ Figma 0–1 Color Math:
 
 ## Style D: Dark Product Deck (Startup Pitch)
 
-Canonical build: [`case-studies/optimaa-pitch-deck.md`](../case-studies/optimaa-pitch-deck.md). Use for the owner's own startup decks, especially when a website carries the same deck.
+Use for startup decks, especially when a website carries the same deck.
 
 - **Canvas:** warm moss-graphite `#1A1C18`, never pure black. Cards `#23261F` with an 8% white hairline.
 - **Palette:** off-white `#ECEAE2` headings, light warm grey body, one soft jade accent `#8BD7AA`. No blue, orange, amber, lime or purple.
-- **Type:** the product's web fonts (Optimaa: Geist + Geist Mono) so deck and site match. Titles 42px, body 16–21px.
+- **Type:** the product's web fonts (for example Geist + Geist Mono) so deck and site match. Titles 42px, body 16–21px.
 - **Titles:** one line that states the problem, second half in grey. Jade keyword highlights that tell the story on their own.
 - **Logo:** big lockup on the cover (64px mark, 44px wordmark); mark + wordmark top-right on every other slide; page number bottom-right.
 - **Exhibits:** real product mock-ups in darker panels (app window, phone); charts in off-white and greys with jade only on the figure that matters.

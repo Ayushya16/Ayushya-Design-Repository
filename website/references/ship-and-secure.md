@@ -5,7 +5,7 @@
 
 ## 1. Hosting
 
-- **Vercel, one project for the whole product.** Extra pages (e.g. the simulator) live under the same project as plain HTML in `public/simulator/`, so one domain, one set of headers, one intro.
+- **Vercel, one project for the whole product.** Extra pages (e.g. a live tool) live under the same project as plain HTML in `public/tool/`, so one domain, one set of headers, one intro.
 - Free URL: `<name>.vercel.app`. Free custom subdomains like `is-a.dev` forbid commercial use and AI-made PRs, so don't use them for a startup.
 - Old GitHub Pages URLs become redirect pages (`index.html` + `404.html` with `<meta http-equiv="refresh">` and a canonical link) so printed and shared links keep working.
 - Vite `base`: `process.env.VERCEL ? '/' : '/<repo>/'` if the repo still builds for Pages.
@@ -13,12 +13,12 @@
 
 ## 2. Security Headers (every route)
 
-Copy [`../snippets/vercel.json`](../snippets/vercel.json). Per route group:
+Set these in `vercel.json`, per route group:
 
 | Route | CSP highlights | Frame | Extra |
 |---|---|---|---|
-| Site `/((?!simulator\|admin\|api).*)` | `script-src 'self'`, fonts from Google only, `connect-src 'self'`, `form-action 'none'`, `object-src 'none'` | `SAMEORIGIN` | |
-| Legacy inline-script pages `/simulator(.*)` | Same, plus `script-src 'unsafe-inline'` (only where the old page needs it) | `SAMEORIGIN` | |
+| Site `/((?!tool\|admin\|api).*)` | `script-src 'self'`, fonts from Google only, `connect-src 'self'`, `form-action 'none'`, `object-src 'none'` | `SAMEORIGIN` | |
+| Legacy inline-script pages `/tool(.*)` | Same, plus `script-src 'unsafe-inline'` (only where the old page needs it) | `SAMEORIGIN` | |
 | `/admin(.*)` | `frame-src 'self'` (probe iframe), `frame-ancestors 'none'` | `DENY` | `Cache-Control: no-store`, `X-Robots-Tag: noindex` |
 | `/api/(.*)` | `default-src 'none'` | `DENY` | |
 | `/assets/(.*)` | | | `max-age=31536000, immutable` |
@@ -29,7 +29,7 @@ Never inline secrets in client code. A static site has no backend to reach unles
 
 ## 3. The Admin Text Editor Pattern
 
-Lets the owner fix small bits of text on the live site from a phone, with no redeploy. Code: [`../snippets/admin-api/`](../snippets/admin-api/).
+Lets the owner fix small bits of text on the live site from a phone, with no redeploy.
 
 **How it works**
 1. `public/content-overrides.js` (loaded with `defer` and a `data-page` name on every page) fetches `/api/content?page=<name>`, walks text nodes and replaces exact, whitespace-normalised matches. A `MutationObserver` re-applies after React renders; it disconnects while it writes. `?original=1` skips overrides.

@@ -1,19 +1,19 @@
 # Explainer Videos
-> How I want animated explainers made. Learned from the Optimaa explainer (1080p, ~67s), which went through three rounds: a minimal motion-graphics cut, then a stick-figure presenter with voice and music, then a full rewrite because it "sounds too robotic" and looked like "a deck sliding through".
+> How I want animated explainers made. Learned over three rounds of one explainer (1080p, about a minute): a minimal motion-graphics cut, then a stick-figure presenter with voice and music, then a full rewrite because it "sounds too robotic" and looked like "a deck sliding through".
 > Scripts: [`../video/mix.mjs`](../video/mix.mjs) (frames + voice + ducked music → MP4) and [`../video/music.mjs`](../video/music.mjs) (original background track, synthesised).
 
 ---
 
 ## 1. What I Want
 
-1. **Not a slideshow.** Every scene has moving parts that act out the line: a sun rising and a clock spinning while someone types, calendar pages flipping, forms dropping into a pile, values flying along a curve into the logo, a grid being scanned. If a scene could be a slide with a fade, redo it.
-2. **A story, not a feature list.** Open on a person with the problem ("Every morning, an engineer opens the same simulation and types the same seven values. Again."), then the product, then the steps, then where it goes next, then the line to remember.
-3. **A presenter.** A stick figure whose head is the logo, with speech bubbles. It drops in, squashes on landing, waves hello and goodbye, points at what it is explaining, and the logo's dot orbits while it talks.
+1. **Not a slideshow.** Every scene has moving parts that act out the line: a sun rising and a clock spinning while someone types, calendar pages flipping, forms dropping into a pile. If a scene could be a slide with a fade, redo it.
+2. **A story, not a feature list.** Open on a person with the problem (what they do every day, and what it costs them), then the product, then the steps, then where it goes next, then the line to remember.
+3. **A presenter.** A stick figure whose head is the logo, with speech bubbles. It drops in, squashes on landing, waves hello and goodbye, points at what it is explaining, and the logo moves while it talks.
 4. **A voice that sounds human.** Never the built-in Windows voice. Look up what reel creators use, pick a smooth voice, and save the first line in three or four candidates so I can choose.
 5. **Music under the voice.** An original track (no licensing risk), ducked whenever the voice speaks, fading in and out.
 6. **Captions**, word-highlighted as they're spoken.
-7. **Same brand as the site and deck:** near-black background, Geist, one accent (mint `#34D399` / emerald `#10B981`), the same logo build as the website intro.
-8. **Same facts as the site.** No figure the site doesn't make. Precedents are labelled as such ("Phone keyboards already do a little of this. We're taking it much further."). No personal email on screen, since a video can't be edited later.
+7. **Same brand as the site and deck:** same background, typeface and single accent, and the same logo build as the website intro.
+8. **Same facts as the site.** No figure the site doesn't make. Precedents are labelled as such. No personal email on screen, since a video can't be edited later.
 
 ## 2. Pipeline That Worked
 
@@ -39,4 +39,4 @@
 - Robotic TTS, stock music with unclear licences, sparkle "AI" effects.
 - Scenes that are slides with a crossfade.
 - Claims or numbers that aren't on the website.
-- Calling an existing feature (phone keyboards) our idea.
+- Calling an existing feature our idea.

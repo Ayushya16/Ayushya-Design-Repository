@@ -1,5 +1,5 @@
 # Case Study: Personal Portfolio (Trading Cards × Superheroes)
-> My portfolio at [ayushya-personal-website.vercel.app](https://ayushya-personal-website.vercel.app). The opposite end of the house style from Optimaa: playful and full of secrets, but still professional and true to the resume. Plain HTML, CSS and JS, deployed with `vercel --prod`.
+> My portfolio at [ayushya-personal-website.vercel.app](https://ayushya-personal-website.vercel.app). The playful end of the house style: full of secrets, but still professional and true to the resume. Plain HTML, CSS and JS, deployed with `vercel --prod`.
 
 ---
 
@@ -16,12 +16,10 @@
 |---|---|
 | "Make it as good as you can, keep the fun, align everything to my current resume." | Rebuilt as trading cards; numbers not on the resume removed; dates and titles updated. |
 | "Dark themed overall, more superhero elements, edgy and professional mix." | The superhero layer above. Purple gradient gone. |
-| "Add Optimaa, but not on the resume." / "Don't give Optimaa a secret identity." | Founder card added, **plain and serious**: no joke treatment on the startup. |
 | Remove three easter eggs (Professor Oak lights, Konami, `sudo hire`). | Removed, including the hints that pointed at them; counts and progress kept consistent. |
 | "Add a scrolling animation." | Section reveals on scroll. |
 | "Every visit starts the secret counter at zero, refresh goes back to the top." | Progress resets per visit; `history.scrollRestoration = 'manual'`. |
 | "A liquid glass reveal. I didn't mean a little bubble on the card: make it invisible, reveal only when someone naturally hovers, and the whole trainer card, not just the photo." | **Hidden-until-hover glass reveal across the whole card.** Easter eggs reward natural behaviour, they don't advertise themselves. |
-| "Make the Optimaa logo a hovering 3D particle logo that disintegrates." | Particle logo in the Optimaa section (same idea as the Optimaa site, see [`../references/motion.md`](../references/motion.md)). |
 | "'He takes orders in the terminal' doesn't hint at Flash. Make it 'the fastest man alive'." | **A hint must point at the answer.** Check each hint against its answer before shipping. |
 | Associate Consultant at a consulting club with its logo. | Added under Leadership with the real logo from the web. |
 | New internship added: "ew shitty design, no 'starting when' stuff." | Countdown, "New card" ribbon, foil shimmer and "up next" line removed. **All cards look the same**: same layout, animation and flip, only the colour differs. |

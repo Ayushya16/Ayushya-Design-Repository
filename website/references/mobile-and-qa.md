@@ -28,7 +28,7 @@ It emulates an iPhone (touch, DPR 2), scrolls the whole page so reveals fire, th
 - every interactive element smaller than 24px,
 - and saves N viewport screenshots. **Open and look at them.**
 
-Run it at 360, 390, 430, 768. Then drive the interactions by touch (`Input.dispatchTouchEvent`): open the menu, open the deck, swipe, press steppers, log in to admin. A launch with no interaction is not a test.
+Run it at 360, 390, 430, 768. Then drive the interactions by touch (`Input.dispatchTouchEvent`): open the menu, open any viewer, swipe, press steppers. A launch with no interaction is not a test.
 
 ## 3. Desktop Checks
 

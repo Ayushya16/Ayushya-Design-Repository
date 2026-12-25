@@ -239,7 +239,6 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 | [../copy-and-data-integrity.md](../copy-and-data-integrity.md) | Writing any slide or doc text, or using any number. |
 | [references/professional-mode.md](references/professional-mode.md) | Professional / MBB decks. |
 | [references/mix-mode.md](references/mix-mode.md) | Mix decks: Client-Brand Story, Dark Data Story, Editorial, Dark Product Deck. |
-| [case-studies/optimaa-pitch-deck.md](case-studies/optimaa-pitch-deck.md) | A startup pitch deck, a dark deck, or a deck that also appears on a website. |
 | [references/funky-poppy-mode.md](references/funky-poppy-mode.md) | Funky / Poppy Brutalism decks. |
 | [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
 | [case-studies/consulting-proposal-deck.md](case-studies/consulting-proposal-deck.md) | A short client proposal (plus MOU) for a consulting club or firm, and the final alignment check. |
