@@ -1,6 +1,7 @@
 # Ayushya Design Repository
 > My personal design system for AI agents (Claude, Antigravity, Cursor, Gemini). It records **what I like**, learned from real projects and reviewer feedback, so any agent can build in my style without being told twice.
 > Four parts: **[`decks/`](decks/)** for presentation decks, one-slide applications and explainer videos, **[`reports/`](reports/)** for A4 reports and the decks that pitch them, **[`sheets/`](sheets/)** for spreadsheets, and **[`website/`](website/)** for websites and landing pages. One shared taste profile sits above all four.
+> **New here? Read the [guide](GUIDE.md):** what this repo is, my taste in plain words, and what you can use it for.
 
 ---
 
@@ -9,6 +10,7 @@
 ```
 Ayushya-Design-Repository/
 ├── README.md                         # This file
+├── GUIDE.md                          # Plain-language overview: the repo, my taste, what to use it for
 ├── taste-profile.md                  # READ FIRST: my likes, dislikes, working preferences (all media)
 ├── copy-and-data-integrity.md        # Human-sounding copy, punctuation, stat accuracy (all media)
 │
