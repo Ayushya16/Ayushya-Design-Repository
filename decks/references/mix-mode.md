@@ -25,7 +25,7 @@
 
 ## Style A: Client-Brand Story (Default for Applications)
 
-Canonical build: [`case-studies/dalberg-one-slide.md`](../case-studies/dalberg-one-slide.md).
+Canonical build: [`case-studies/dalberg-one-slide.md`](../case-studies/dalberg-one-slide.md). Two more: [two-slide case deck](../case-studies/two-slide-case-deck.md) and, for partner proposals, [Conquest](../case-studies/conquest-partner-proposals.md).
 
 - **Canvas:** white `#FFFFFF`.
 - **Palette:** the client's real brand colours, pulled from their website HTML/CSS (count hex frequencies; the most-used saturated colour is the accent). Example (Dalberg): maroon `#881946`, sand `#F5D59A`, darker sand `#D9A94E` for comparison bars, charcoal `#313131` / `#494949`, light `#F1F3F9`.

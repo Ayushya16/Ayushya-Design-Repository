@@ -242,6 +242,8 @@ Every slide adheres to a fixed widescreen 16:9 canvas layout:
 | [references/funky-poppy-mode.md](references/funky-poppy-mode.md) | Funky / Poppy Brutalism decks. |
 | [case-studies/dalberg-one-slide.md](case-studies/dalberg-one-slide.md) | Any one-slide application or story + data slide. |
 | [case-studies/consulting-proposal-deck.md](case-studies/consulting-proposal-deck.md) | A short client proposal (plus MOU) for a consulting club or firm, and the final alignment check. |
+| [case-studies/two-slide-case-deck.md](case-studies/two-slide-case-deck.md) | A one or two-slide case competition answer with a product idea. |
+| [case-studies/conquest-partner-proposals.md](case-studies/conquest-partner-proposals.md) | Sponsor or partner proposals, event decks and impact reports. |
 | [case-studies/resumes-and-cover-letters.md](case-studies/resumes-and-cover-letters.md) | Resumes, cover letters or any one-page document in Figma. |
 | [references/one-slider-styles.md](references/one-slider-styles.md) | One-page company teardowns or VC thesis pages: 8 styles over one shared skeleton. |
 | [references/one-slider-recipes.md](references/one-slider-recipes.md) | Building those pages in Figma: helper code, signature moves, real-logo pipeline, export. |

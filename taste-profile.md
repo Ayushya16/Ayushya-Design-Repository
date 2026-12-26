@@ -124,6 +124,7 @@ From decks, a consulting club proposal, role-tailored resumes and the portfolio.
 - **Scope is explicit.** "We set it up" vs "we give you the roadmap" is spelled out on the slide.
 - **Names on the cover are enough personalisation**; pictures that don't fit get cut.
 - **Spreadsheets look like working files, not slides.** Grey headers, borders, gridlines on, short label titles. A navy-header version got "this looks ai." See [`sheets/SKILL.md`](sheets/SKILL.md).
+- **Two decks to copy from:** the [two-slide case deck](decks/case-studies/two-slide-case-deck.md) (white, client colours, dotted panels, one solid block) and the [Conquest proposals](decks/case-studies/conquest-partner-proposals.md) (off-white, one confident orange, split cover with the partner's logo).
 - **Problems get crosses, not ticks.**
 - **Everything visible at once** for core content. Clever reveals (fanned hands, carousels) are for play, not for the main facts.
 - **Uniform cards.** No "new" ribbons, countdowns or "starting soon" lines. "Ew."
