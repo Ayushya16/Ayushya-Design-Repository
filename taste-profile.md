@@ -105,6 +105,7 @@
 | Decks (Figma or code), one-slide applications | [`decks/SKILL.md`](decks/SKILL.md) |
 | Explainer and promo videos | [`decks/references/explainer-video.md`](decks/references/explainer-video.md) |
 | A4 reports and their pitch decks | [`reports/SKILL.md`](reports/SKILL.md) |
+| Spreadsheets | [`sheets/SKILL.md`](sheets/SKILL.md) |
 | Websites and landing pages | [`website/SKILL.md`](website/SKILL.md) |
 
 Sections 1 to 4 of this file (real data, human copy, no em dashes, verify visually, flag what needs a human check) apply to all of them.
@@ -122,6 +123,7 @@ From decks, a consulting club proposal, role-tailored resumes and the portfolio.
 - **Background people and decoration stay quiet.** When asked to tone them down, reduce both opacity and area.
 - **Scope is explicit.** "We set it up" vs "we give you the roadmap" is spelled out on the slide.
 - **Names on the cover are enough personalisation**; pictures that don't fit get cut.
+- **Spreadsheets look like working files, not slides.** Grey headers, borders, gridlines on, short label titles. A navy-header version got "this looks ai." See [`sheets/SKILL.md`](sheets/SKILL.md).
 - **Problems get crosses, not ticks.**
 - **Everything visible at once** for core content. Clever reveals (fanned hands, carousels) are for play, not for the main facts.
 - **Uniform cards.** No "new" ribbons, countdowns or "starting soon" lines. "Ew."

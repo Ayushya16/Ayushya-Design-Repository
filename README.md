@@ -1,6 +1,6 @@
 # Ayushya Design Repository
 > My personal design system for AI agents (Claude, Antigravity, Cursor, Gemini). It records **what I like**, learned from real projects and reviewer feedback, so any agent can build in my style without being told twice.
-> Three parts: **[`decks/`](decks/)** for presentation decks, one-slide applications and explainer videos, **[`reports/`](reports/)** for A4 reports and the decks that pitch them, and **[`website/`](website/)** for websites and landing pages. One shared taste profile sits above all three.
+> Four parts: **[`decks/`](decks/)** for presentation decks, one-slide applications and explainer videos, **[`reports/`](reports/)** for A4 reports and the decks that pitch them, **[`sheets/`](sheets/)** for spreadsheets, and **[`website/`](website/)** for websites and landing pages. One shared taste profile sits above all four.
 
 ---
 
@@ -42,6 +42,10 @@ Ayushya-Design-Repository/
 │   └── case-studies/
 │       └── dabur-equity-report.md    # 7 report options + 3 decks, Dabur India
 │
+├── sheets/                           # Spreadsheets: appendices, calculations, source lists
+│   ├── SKILL.md                      # Agent skill: plain working spreadsheets
+│   └── working-sheet-template.xlsx   # Template with sample data
+│
 └── website/                          # Websites and landing pages
     ├── SKILL.md                      # Agent skill: websites
     ├── references/
@@ -61,7 +65,7 @@ Ayushya-Design-Repository/
 
 1. **[taste-profile.md](taste-profile.md)**: my likes, dislikes and working preferences. Overrides everything else.
 2. **[copy-and-data-integrity.md](copy-and-data-integrity.md)**: how copy should sound and how numbers must be handled.
-3. Then **[decks/SKILL.md](decks/SKILL.md)**, **[reports/SKILL.md](reports/SKILL.md)** or **[website/SKILL.md](website/SKILL.md)**.
+3. Then **[decks/SKILL.md](decks/SKILL.md)**, **[reports/SKILL.md](reports/SKILL.md)**, **[sheets/SKILL.md](sheets/SKILL.md)** or **[website/SKILL.md](website/SKILL.md)**.
 
 ---
 
@@ -90,6 +94,10 @@ Ayushya-Design-Repository/
 | **Dalal Street Broker** | A4 | Indian broker format: red bar, grey title tabs, red band cover | |
 
 Every page pairs charts with text (never a page of only charts), carries an action title, numbered exhibits with sources, and both logos (institution + subject company). See [reports/SKILL.md](reports/SKILL.md) and the [Dabur case study](reports/case-studies/dabur-equity-report.md).
+
+## 📊 Sheets: Plain Working Spreadsheets
+
+Calibri, light grey headers, thin black borders, gridlines on, short label titles. Yellow marks our own estimates and blue marks sourced inputs. No dark header bars, headline titles or pastel bands: those looked AI-made. See [sheets/SKILL.md](sheets/SKILL.md) and the [template](sheets/working-sheet-template.xlsx).
 
 ## 🌐 Websites: The House Style
 
@@ -145,6 +153,7 @@ Copy or symlink `decks/` and `website/` into your skills directory (`~/.claude/s
 ### In Any AI Tool
 - **Deck:** give it `taste-profile.md` and `decks/SKILL.md` (or `decks/DECK_DESIGN_SYSTEM_PROMPT.md`), then: *"Design this using my design system in **[Professional | Mix | Funky]** mode. Follow my taste profile. Zero AI tells."*
 - **Report:** give it `taste-profile.md` and `reports/SKILL.md`, then: *"Lay out this report in **[style]** from my report styles, A4, with a matching deck."*
+- **Spreadsheet:** give it `taste-profile.md`, `sheets/SKILL.md` and the template, then: *"Lay out this sheet in my working-sheet style."*
 - **Website:** give it `taste-profile.md`, `website/SKILL.md` and `website/snippets/`, then: *"Build this site in my house style. Run the mobile audit and a security review before you say it's done."*
 
 ---
